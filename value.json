@@ -1,5 +1,5 @@
 {
-  "23/11/2026": {
+  "28/11/2026": {
     "Uniques": {
       "Corrupt": {
         "Value": "230",
@@ -49,10 +49,10 @@
         "Owner": "d0wnfalling"
       },
       "Gold Elderwood": {
-        "Origin": "Halloween 2019 LB",
+        "Origin": "Halloween 2022 LB",
         "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "ironjenjin"
+        "Year": "2022",
+        "Owner": "AstropIuto"
       },
       "Gold Minty": {
         "Origin": "Christmas 2019 Gifting LB",
@@ -90,22 +90,10 @@
         "Year": "2021",
         "Owner": "Songbreeze15"
       },
-      "Gold Swirly Gun": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "SimplyALemon"
-      },
-      "Gold Swirly Axe": {
+      "Gold Swirly": {
         "Origin": "Christmas 2021 Tokens LB",
         "Event": "Christmas",
         "Year": "2021",
-        "Owner": "AstropIuto"
-      },
-      "Gold Elderwood Blade": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
         "Owner": "AstropIuto"
       },
       "Gold Icecrusher": {
@@ -199,10 +187,10 @@
         "Owner": "mfdubs"
       },
       "Silver Elderwood": {
-        "Origin": "Halloween 2019 LB",
+        "Origin": "Halloween 2022 LB",
         "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "Dheawalker"
+        "Year": "2022",
+        "Owner": "MorallyLow"
       },
       "Silver Minty": {
         "Origin": "Christmas 2019 Gifting LB",
@@ -240,23 +228,11 @@
         "Year": "2021",
         "Owner": "ChrisPatron"
       },
-      "Silver Swirly Gun": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "sirehns"
-      },
-      "Silver Swirly Axe": {
+      "Silver Swirly": {
         "Origin": "Christmas 2021 Tokens LB",
         "Event": "Christmas",
         "Year": "2021",
         "Owner": "iGoa_t"
-      },
-      "Silver Elderwood Blade": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Owner": "MorallyLow"
       },
       "Silver Icecrusher": {
         "Origin": "Christmas 2022 Gifting LB",
@@ -349,10 +325,10 @@
         "Owner": "OverseerGreenEye1"
       },
       "Bronze Elderwood": {
-        "Origin": "Halloween 2019 LB",
+        "Origin": "Halloween 2022 LB",
         "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "Chowinz"
+        "Year": "2022",
+        "Owner": "Maliviolent"
       },
       "Bronze Minty": {
         "Origin": "Christmas 2019 Gifting LB",
@@ -390,23 +366,11 @@
         "Year": "2021",
         "Owner": "dedpvp"
       },
-      "Bronze Swirly Gun": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "supscapes"
-      },
-      "Bronze Swirly Axe": {
+      "Bronze Swirly": {
         "Origin": "Christmas 2021 Tokens LB",
         "Event": "Christmas",
         "Year": "2021",
         "Owner": "supscapes"
-      },
-      "Bronze Elderwood Blade": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Owner": "Maliviolent"
       },
       "Bronze Icecrusher": {
         "Origin": "Christmas 2022 Gifting LB",
@@ -496,9 +460,9 @@
         "Year": "2018"
       },
       "Blue Elderwood": {
-        "Origin": "Halloween 2019 LB",
+        "Origin": "Halloween 2022 LB",
         "Event": "Halloween",
-        "Year": "2019"
+        "Year": "2022"
       },
       "Blue Minty": {
         "Origin": "Christmas 2019 Gifting LB",
@@ -530,20 +494,10 @@
         "Event": "Halloween",
         "Year": "2021"
       },
-      "Blue Swirly Gun": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021"
-      },
-      "Blue Swirly Axe": {
+      "Blue Swirly": {
         "Origin": "Christmas 2021 Tokens LB",
         "Event": "Christmas",
         "Year": "2021"
-      },
-      "Blue Elderwood Blade": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022"
       },
       "Red Icecrusher": {
         "Origin": "Christmas 2022 Gifting LB",
@@ -608,31 +562,32 @@
     },
     "Sets": {
       "Chroma Ever Set": {
-        "Value": "95000",
-        "Range": "95,000 - 99,000",
+        "Value": "102000",
+        "Range": "102,000 - 106,000",
         "Stability": "Doing Well",
         "Demand": "7",
         "Rarity": "8",
-        "Diff": "+4,000",
-        "PctChange": "+4.4%",
+        "Diff": "+3,000",
+        "PctChange": "+3.0%",
         "Contains": "Chroma Evergreen, Chroma Evergun"
       },
       "Chroma Bauble Set": {
-        "Value": "31825",
-        "Stability": "Stable",
+        "Value": "33825",
+        "Range": "33,825 - 35,825",
+        "Stability": "Doing Well",
         "Demand": "7",
         "Rarity": "6",
         "Diff": "+1,000",
-        "PctChange": "+3.2%",
+        "PctChange": "+3.0%",
         "Contains": "Chroma Bauble, Chroma Ornament"
       },
       "Chroma Alien Set": {
-        "Value": "30500",
+        "Value": "31500",
         "Stability": "Stable",
         "Demand": "6",
         "Rarity": "6",
-        "Diff": "-500",
-        "PctChange": "-1.6%",
+        "Diff": "+500",
+        "PctChange": "+1.6%",
         "Contains": "Chroma Alienbeam, Chroma Raygun"
       },
       "Chroma Sun Set": {
@@ -644,24 +599,24 @@
         "PctChange": "-1.8%",
         "Contains": "Chroma Sunrise, Chroma Sunset"
       },
-      "Full Chroma Ember Set": {
-        "Value": "13300",
-        "Range": "12,250 - 13,300",
-        "Stability": "Underpaid For",
+      "Full C. Ember Set": {
+        "Value": "12100",
+        "Range": "11,550 - 12,350",
+        "Stability": "Fluctuating",
         "Demand": "5",
         "Rarity": "5",
-        "Diff": "-3,050",
-        "PctChange": "-18.6%",
+        "Diff": "+200",
+        "PctChange": "+1.7%",
         "Contains": "Chroma Emberbow, Chroma Emberscythe, Chroma Embersickle"
       },
-      "Chroma Emberscythe Set": {
-        "Value": "11500",
-        "Range": "10,500 - 11,500",
-        "Stability": "Underpaid For",
+      "C. Emberscythe Set": {
+        "Value": "10500",
+        "Range": "10,000 - 10,750",
+        "Stability": "Fluctuating",
         "Demand": "5",
         "Rarity": "5",
-        "Diff": "-3,000",
-        "PctChange": "-20.7%",
+        "Diff": "+250",
+        "PctChange": "+2.4%",
         "Contains": "Chroma Emberscythe, Chroma Emberbow"
       },
       "Chroma Snow Set": {
@@ -682,14 +637,14 @@
         "PctChange": "+2.6%",
         "Contains": "Chroma Blizzard, Chroma Snowstorm"
       },
-      "Chroma Embersickle Set": {
-        "Value": "7300",
-        "Range": "6,750 - 7,300",
+      "C. Embersickle Set": {
+        "Value": "6350",
+        "Range": "6,050 - 6,350",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "5",
-        "Diff": "-550",
-        "PctChange": "-7.0%",
+        "Diff": "-300",
+        "PctChange": "-4.5%",
         "Contains": "Chroma Embersickle, Chroma Emberbow"
       },
       "Chroma Sweet Set": {
@@ -702,12 +657,13 @@
         "Contains": "Chroma Sweet, Chroma Treat"
       },
       "Chroma Mortal Set": {
-        "Value": "3200",
-        "Stability": "Stable",
+        "Value": "3000",
+        "Range": "2,900 - 3,000",
+        "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "4",
-        "Diff": "-400",
-        "PctChange": "-11.1%",
+        "Diff": "-100",
+        "PctChange": "-3.2%",
         "Contains": "Chroma Mortal, Chroma Immortal"
       },
       "Chroma Beach Set": {
@@ -748,8 +704,8 @@
         "Contains": "Chroma Fire Bat, Chroma Fire Bear, Chroma Fire Bunny, Chroma Fire Cat, Chroma Fire Dog, Chroma Fire Fox, Chroma Fire Pig"
       },
       "Traveler's Set": {
-        "Value": "11000",
-        "Range": "10,900 - 11,000",
+        "Value": "10900",
+        "Range": "10,800 - 10,900",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "5",
@@ -758,23 +714,23 @@
         "Contains": "Traveler's Axe, Traveler's Gun"
       },
       "Ever Set": {
-        "Value": "6400",
-        "Range": "6,400 - 6,600",
+        "Value": "6850",
+        "Range": "6,850 - 7,100",
         "Stability": "Overpaid For",
         "Demand": "6",
         "Rarity": "4",
-        "Diff": "+125",
-        "PctChange": "+2.0%",
+        "Diff": "+225",
+        "PctChange": "+3.4%",
         "Contains": "Evergreen, Evergun"
       },
       "Celestial Set": {
-        "Value": "4525",
-        "Range": "4,525 - 4,575",
+        "Value": "4725",
+        "Range": "4,725 - 4,825",
         "Stability": "Doing Well",
         "Demand": "6",
         "Rarity": "4",
-        "Diff": "+50",
-        "PctChange": "+1.1%",
+        "Diff": "+100",
+        "PctChange": "+2.2%",
         "Contains": "Celestial, Constellation"
       },
       "Alien Set": {
@@ -786,16 +742,6 @@
         "PctChange": "-1.3%",
         "Contains": "Alienbeam, Raygun"
       },
-      "Vampire's Set": {
-        "Value": "2950",
-        "Range": "2,900 - 2,950",
-        "Stability": "Underpaid For",
-        "Demand": "5",
-        "Rarity": "4",
-        "Diff": "-75",
-        "PctChange": "-2.5%",
-        "Contains": "Vampire's Axe, Vampire's Gun"
-      },
       "Dark Set": {
         "Value": "2875",
         "Stability": "Stable",
@@ -804,6 +750,15 @@
         "Diff": "-50",
         "PctChange": "-1.7%",
         "Contains": "Darkshot, Darksword"
+      },
+      "Vampire's Set": {
+        "Value": "2750",
+        "Stability": "Stable",
+        "Demand": "5",
+        "Rarity": "4",
+        "Diff": "-100",
+        "PctChange": "-3.5%",
+        "Contains": "Vampire's Axe, Vampire's Gun"
       },
       "Sakura Set": {
         "Value": "2310",
@@ -824,24 +779,14 @@
         "Contains": "Sunrise, Sunset"
       },
       "Full Ember Set": {
-        "Value": "1280",
-        "Range": "1,175 - 1,285",
+        "Value": "1175",
+        "Range": "1,070 - 1,180",
         "Stability": "Fluctuating",
         "Demand": "5",
         "Rarity": "3",
-        "Diff": "-155",
-        "PctChange": "-10.8%",
+        "Diff": "-105",
+        "PctChange": "-8.2%",
         "Contains": "Emberbow, Emberscythe, Embersickle"
-      },
-      "Emberscythe Set": {
-        "Value": "1150",
-        "Range": "1,050 - 1,150",
-        "Stability": "Underpaid For",
-        "Demand": "5",
-        "Rarity": "3",
-        "Diff": "-150",
-        "PctChange": "-11.5%",
-        "Contains": "Emberbow, Emberscythe"
       },
       "Snow Set": {
         "Value": "1065",
@@ -851,6 +796,16 @@
         "Diff": "+25",
         "PctChange": "+2.4%",
         "Contains": "Snowcannon, Snow Dagger"
+      },
+      "Emberscythe Set": {
+        "Value": "1050",
+        "Range": "950 - 1,050",
+        "Stability": "Underpaid For",
+        "Demand": "5",
+        "Rarity": "3",
+        "Diff": "-100",
+        "PctChange": "-8.7%",
+        "Contains": "Emberbow, Emberscythe"
       },
       "Soul Set": {
         "Value": "950",
@@ -862,13 +817,13 @@
         "Contains": "Soul, Spirit"
       },
       "Bauble Set": {
-        "Value": "840",
-        "Range": "840 - 890",
+        "Value": "915",
+        "Range": "915 - 965",
         "Stability": "Doing Well",
         "Demand": "6",
         "Rarity": "4",
-        "Diff": "+50",
-        "PctChange": "+6.3%",
+        "Diff": "+25",
+        "PctChange": "+2.8%",
         "Contains": "Bauble, Ornament"
       },
       "Rainbow Set": {
@@ -899,22 +854,22 @@
         "Contains": "Bloom, Flora"
       },
       "Embersickle Set": {
-        "Value": "705",
-        "Range": "650 - 710",
+        "Value": "650",
+        "Range": "595 - 655",
         "Stability": "Fluctuating",
         "Demand": "5",
         "Rarity": "3",
-        "Diff": "-80",
-        "PctChange": "-10.2%",
+        "Diff": "-55",
+        "PctChange": "-7.8%",
         "Contains": "Embersickle, Emberbow"
       },
       "Bow Set": {
-        "Value": "530",
+        "Value": "570",
         "Stability": "Stable",
         "Demand": "4",
         "Rarity": "2",
         "Diff": "+20",
-        "PctChange": "+3.9%",
+        "PctChange": "+3.6%",
         "Contains": "Harvester, Icepiercer"
       },
       "Blizzard Set": {
@@ -945,12 +900,12 @@
         "Contains": "Ocean, Waves"
       },
       "Full Ice Set": {
-        "Value": "317",
+        "Value": "337",
         "Stability": "Stable",
         "Demand": "4",
         "Rarity": "2",
         "Diff": "+10",
-        "PctChange": "+3.3%",
+        "PctChange": "+3.1%",
         "Contains": "Icebreaker, Iceblaster, Icepiercer"
       },
       "Sweet Set": {
@@ -991,12 +946,12 @@
         "Contains": "Mortal, Immortal"
       },
       "Bat Set": {
-        "Value": "185",
+        "Value": "195",
         "Stability": "Stable",
         "Demand": "3",
         "Rarity": "2",
         "Diff": "+5",
-        "PctChange": "+2.8%",
+        "PctChange": "+2.6%",
         "Contains": "Bat, Makeshift"
       },
       "Pearl Set": {
@@ -1008,6 +963,16 @@
         "PctChange": "-6.1%",
         "Contains": "Pearl, Pearlshine"
       },
+      "Candy Set": {
+        "Value": "130",
+        "Range": "130 - 150",
+        "Stability": "Doing Well",
+        "Demand": "3",
+        "Rarity": "2",
+        "Diff": "+5",
+        "PctChange": "+4.0%",
+        "Contains": "Candy, Sugar"
+      },
       "Beach Set": {
         "Value": "130",
         "Stability": "Stable",
@@ -1016,15 +981,6 @@
         "Diff": "-10",
         "PctChange": "-7.1%",
         "Contains": "Beachy, Sands"
-      },
-      "Candy Set": {
-        "Value": "120",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Diff": "+5",
-        "PctChange": "+4.3%",
-        "Contains": "Candy, Sugar"
       },
       "Full Elderwood Set": {
         "Value": "97",
@@ -1140,7 +1096,7 @@
         "Demand": "1",
         "Rarity": "2",
         "Diff": "-2",
-        "PctChange": "-6.2%",
+        "PctChange": "-6.3%",
         "Contains": "Gingerblade, Ginger Luger"
       },
       "Logchopper Set": {
@@ -1186,7 +1142,7 @@
         "Demand": "3",
         "Rarity": "4",
         "Diff": "-1",
-        "PctChange": "-0.2%",
+        "PctChange": "-0.3%",
         "Contains": "Blue Pumpkin [HALLOWS2018], Green Pumpkin [HALLOWS2018], Purple Pumpkin [HALLOWS2018], Red Pumpkin [HALLOWS2018]"
       },
       "Latte Set": {
@@ -1216,14 +1172,14 @@
         "PctChange": "+3.9%",
         "Contains": "Zombified (Gun), Zombified (Knife)"
       },
-      "Gingerbread Set [XMAS2019]": {
-        "Value": "86",
+      "Gingerbread Set": {
+        "Value": "13",
         "Stability": "Stable",
         "Demand": "2",
         "Rarity": "4",
-        "Diff": "+5",
-        "PctChange": "+6.2%",
-        "Contains": "Gingerbread (Knife) [XMAS2019], Gingerbread (Gun) [XMAS2019]"
+        "Diff": "+3",
+        "PctChange": "+30.0%",
+        "Contains": "Gingerbread (Gun) [XMAS2020], Gingerbread (Knife) [XMAS2020]"
       },
       "Dark Set (Rare)": {
         "Value": "66",
@@ -1305,15 +1261,6 @@
         "Diff": "+4",
         "PctChange": "+20.0%",
         "Contains": "Wrap (Gun), Wrap (Knife)"
-      },
-      "Gingerbread Set [XMAS2020]": {
-        "Value": "13",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Diff": "+3",
-        "PctChange": "+30.0%",
-        "Contains": "Gingerbread (Gun) [XMAS2020], Gingerbread (Knife) [XMAS2020]"
       },
       "Aurora Set (Rare)": {
         "Value": "8",
@@ -1624,8 +1571,8 @@
         "Contains": "Ultra Wrap, Gold Papers, Blue Papers, Purple Papers, Red Papers, Box of Fertilizer, Green Papers"
       },
       "Small Set (107)": {
-        "Value": "1305",
-        "Range": "1,255 - 1,355",
+        "Value": "1315",
+        "Range": "1,265 - 1,365",
         "Stability": "Fluctuating",
         "Demand": "4",
         "Rarity": "4",
@@ -1634,8 +1581,8 @@
         "Contains": "Batwing, Elderwood Scythe, Hallowscythe, Icebreaker, Icewing, Logchopper, America, Blood, Cowboy, Ghost, Golden, Laser, Phaser, Prince, Shadow, Splitter, Amerilaser, Battleaxe II, Battleaxe, Bioblade, Blaster, Blue Seer, Boneblade, Candy, Chill, Clockwork, Cookieblade, Darkbringer, Deathshard, Eggblade, Elderwood Revolver, Eternal, Eternal II, Eternal III, Eternal IV, Eternalcane, Fang, Flames, Frostbite, Frostsaber, Gemstone, Ghostblade, Ginger Luger, Gingerblade, Green Luger, Hallowgun, Hallow's Blade, Hallow's Edge, Handsaw, Heartblade, Heat, Icebeam, Iceflake, Ice Dragon, Ice Shard, Iceblaster, Jinglegun, Laser, Lightbringer, Luger, Lugercane, Minty, Nebula, Nightblade, Old Glory, Orange Seer, Peppermint, Pixel, Plasmabeam, Plasmablade, Prismatic, Pumpking, Purple Seer, Red Luger, Red Seer, Saw, Seer, Shark, Slasher, Snowflake, Spider, Sugar, Tides, Vampire's Edge, Virtual, Winter's Edge, Xmas, Yellow Seer"
       },
       "Small Set (103)": {
-        "Value": "1240",
-        "Range": "1,190 - 1,290",
+        "Value": "1250",
+        "Range": "1,200 - 1,300",
         "Stability": "Fluctuating",
         "Demand": "4",
         "Rarity": "4",
@@ -1694,8 +1641,8 @@
         "PctChange": "-1.5%"
       },
       "Celestial": {
-        "Value": "2025",
-        "Range": "2,025 - 2,075",
+        "Value": "2125",
+        "Range": "2,125 - 2,175",
         "Stability": "Doing Well",
         "Demand": "6",
         "Rarity": "4",
@@ -1703,46 +1650,45 @@
         "Event": "Christmas",
         "Year": "2024",
         "Diff": "+50",
-        "PctChange": "+2.5%"
+        "PctChange": "+2.4%"
       },
       "Vampire's Axe": {
-        "Value": "1100",
-        "Range": "1,050 - 1,100",
-        "Stability": "Underpaid For",
+        "Value": "1000",
+        "Stability": "Stable",
         "Demand": "5",
         "Rarity": "4",
         "Origin": "Halloween 2024 (Tier 20)",
         "Event": "Halloween",
         "Year": "2024",
         "Diff": "-50",
-        "PctChange": "-4.3%"
+        "PctChange": "-4.8%"
       },
       "Emberbow": {
-        "Value": "575",
-        "Range": "525 - 575",
+        "Value": "525",
+        "Range": "475 - 525",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "3",
         "Origin": "Halloween 2026 (Tier 30)",
         "Event": "Halloween",
         "Year": "2026",
-        "Diff": "-75",
-        "PctChange": "-11.5%"
+        "Diff": "-50",
+        "PctChange": "-8.7%"
       },
       "Emberscythe": {
-        "Value": "575",
-        "Range": "525 - 575",
+        "Value": "525",
+        "Range": "475 - 525",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "3",
         "Origin": "Crafting Embersickle and Emberbow in the Halloween 2026 Cauldron",
         "Event": "Halloween",
         "Year": "2026",
-        "Diff": "-75",
-        "PctChange": "-11.5%"
+        "Diff": "-50",
+        "PctChange": "-8.7%"
       },
       "Harvester": {
-        "Value": "310",
+        "Value": "330",
         "Stability": "Stable",
         "Demand": "4",
         "Rarity": "2",
@@ -1750,10 +1696,10 @@
         "Event": "Halloween",
         "Year": "2021",
         "Diff": "+10",
-        "PctChange": "+3.3%"
+        "PctChange": "+3.1%"
       },
       "Icepiercer": {
-        "Value": "220",
+        "Value": "240",
         "Stability": "Stable",
         "Demand": "4",
         "Rarity": "2",
@@ -1761,7 +1707,7 @@
         "Event": "Christmas",
         "Year": "2022",
         "Diff": "+10",
-        "PctChange": "+4.8%"
+        "PctChange": "+4.3%"
       },
       "Icebreaker": {
         "Value": "65",
@@ -1816,7 +1762,7 @@
         "Event": "Halloween",
         "Year": "2020",
         "Diff": "-2",
-        "PctChange": "-6.2%"
+        "PctChange": "-6.3%"
       },
       "Logchopper": {
         "Value": "17",
@@ -1842,7 +1788,7 @@
       }
     },
     "Chromas": {
-      "Chroma Traveler's Gun": {
+      "C. Traveler's Gun": {
         "Value": "140000",
         "Stability": "Stable",
         "Demand": "8",
@@ -1855,8 +1801,8 @@
         "PctChange": "-3.5%"
       },
       "Chroma Evergun": {
-        "Value": "53000",
-        "Range": "53,000 - 55,000",
+        "Value": "57000",
+        "Range": "57,000 - 59,000",
         "Stability": "Doing Well",
         "Demand": "7",
         "Rarity": "8",
@@ -1865,11 +1811,11 @@
         "Event": "Christmas",
         "Year": "2023",
         "Diff": "+2,000",
-        "PctChange": "+3.9%"
+        "PctChange": "+3.6%"
       },
       "Chroma Evergreen": {
-        "Value": "42000",
-        "Range": "42,000 - 44,000",
+        "Value": "45000",
+        "Range": "45,000 - 47,000",
         "Stability": "Doing Well",
         "Demand": "7",
         "Rarity": "7",
@@ -1877,12 +1823,13 @@
         "Class": "Godly",
         "Event": "Christmas",
         "Year": "2023",
-        "Diff": "+2,000",
-        "PctChange": "+5.0%"
+        "Diff": "+1,000",
+        "PctChange": "+2.3%"
       },
       "Chroma Bauble": {
-        "Value": "30000",
-        "Stability": "Stable",
+        "Value": "32000",
+        "Range": "32,000 - 34,000",
+        "Stability": "Doing Well",
         "Demand": "7",
         "Rarity": "6",
         "Origin": "Christmas 2024 (Gifting)",
@@ -1890,10 +1837,10 @@
         "Event": "Christmas",
         "Year": "2024",
         "Diff": "+1,000",
-        "PctChange": "+3.5%"
+        "PctChange": "+3.2%"
       },
-      "Chroma Constellation": {
-        "Value": "27000",
+      "C. Constellation": {
+        "Value": "28000",
         "Stability": "Stable",
         "Demand": "6",
         "Rarity": "6",
@@ -1901,12 +1848,13 @@
         "Class": "Godly",
         "Event": "Christmas",
         "Year": "2024",
-        "Diff": "-1,000",
-        "PctChange": "-3.6%"
+        "Diff": "+500",
+        "PctChange": "+1.8%"
       },
-      "Chroma Vampire's Gun": {
-        "Value": "24000",
-        "Stability": "Stable",
+      "C. Vampire's Gun": {
+        "Value": "23000",
+        "Range": "22,500 - 23,000",
+        "Stability": "Underpaid For",
         "Demand": "6",
         "Rarity": "6",
         "Origin": "Halloween 2024 (Unboxed)",
@@ -1914,10 +1862,10 @@
         "Event": "Halloween",
         "Year": "2024",
         "Diff": "-500",
-        "PctChange": "-2.0%"
+        "PctChange": "-2.1%"
       },
       "Chroma Alienbeam": {
-        "Value": "18000",
+        "Value": "19000",
         "Stability": "Stable",
         "Demand": "6",
         "Rarity": "6",
@@ -1925,8 +1873,8 @@
         "Class": "Godly",
         "Event": "Halloween",
         "Year": "2025",
-        "Diff": "-500",
-        "PctChange": "-2.7%"
+        "Diff": "+500",
+        "PctChange": "+2.7%"
       },
       "Chroma Raygun": {
         "Value": "12500",
@@ -1965,17 +1913,17 @@
         "PctChange": "-3.1%"
       },
       "Chroma Emberscythe": {
-        "Value": "6000",
+        "Value": "5750",
         "Range": "5,500 - 6,000",
-        "Stability": "Underpaid For",
+        "Stability": "Fluctuating",
         "Demand": "5",
         "Rarity": "5",
         "Origin": "Crafting Embersickle and Emberbow in the Halloween 2026 Cauldron",
         "Class": "Ancient",
         "Event": "Halloween",
         "Year": "2026",
-        "Diff": "-1,000",
-        "PctChange": "-14.3%"
+        "Diff": "+500",
+        "PctChange": "+9.5%"
       },
       "Chroma Blizzard": {
         "Value": "5500",
@@ -2002,8 +1950,8 @@
         "PctChange": "-4.3%"
       },
       "Chroma Emberbow": {
-        "Value": "5500",
-        "Range": "5,000 - 5,500",
+        "Value": "4750",
+        "Range": "4,500 - 4,750",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "5",
@@ -2011,8 +1959,8 @@
         "Class": "Ancient",
         "Event": "Halloween",
         "Year": "2026",
-        "Diff": "-500",
-        "PctChange": "-8.3%"
+        "Diff": "-250",
+        "PctChange": "-5.0%"
       },
       "Chroma Snowstorm": {
         "Value": "4250",
@@ -2074,19 +2022,6 @@
         "Diff": "+25",
         "PctChange": "+1.4%"
       },
-      "Chroma Embersickle": {
-        "Value": "1800",
-        "Range": "1,750 - 1,800",
-        "Stability": "Underpaid For",
-        "Demand": "5",
-        "Rarity": "4",
-        "Origin": "Halloween 2026 (Unboxed)",
-        "Class": "Godly",
-        "Event": "Halloween",
-        "Year": "2026",
-        "Diff": "-50",
-        "PctChange": "-2.7%"
-      },
       "Chroma Treat": {
         "Value": "1775",
         "Stability": "Stable",
@@ -2111,33 +2046,22 @@
         "Diff": "-25",
         "PctChange": "-1.4%"
       },
-      "Chroma Immortal": {
+      "Chroma Embersickle": {
         "Value": "1600",
-        "Stability": "Stable",
+        "Range": "1,550 - 1,600",
+        "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "4",
-        "Origin": "Halloween 2026 (Item Pack)",
+        "Origin": "Halloween 2026 (Unboxed)",
         "Class": "Godly",
         "Event": "Halloween",
         "Year": "2026",
-        "Diff": "+0",
-        "PctChange": "0%"
-      },
-      "Chroma Mortal": {
-        "Value": "1600",
-        "Stability": "Stable",
-        "Demand": "5",
-        "Rarity": "4",
-        "Origin": "Halloween 2026 (Item Pack)",
-        "Class": "Godly",
-        "Event": "Halloween",
-        "Year": "2026",
-        "Diff": "+0",
-        "PctChange": "0%"
+        "Diff": "-50",
+        "PctChange": "-3.0%"
       },
       "Chroma Icecream": {
-        "Value": "1525",
-        "Range": "1,475 - 1,525",
+        "Value": "1500",
+        "Range": "1,450 - 1,500",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "4",
@@ -2147,6 +2071,32 @@
         "Year": "2026",
         "Diff": "-25",
         "PctChange": "-1.6%"
+      },
+      "Chroma Immortal": {
+        "Value": "1500",
+        "Range": "1,450 - 1,500",
+        "Stability": "Underpaid For",
+        "Demand": "5",
+        "Rarity": "4",
+        "Origin": "Halloween 2026 (Item Pack)",
+        "Class": "Godly",
+        "Event": "Halloween",
+        "Year": "2026",
+        "Diff": "-50",
+        "PctChange": "-3.2%"
+      },
+      "Chroma Mortal": {
+        "Value": "1500",
+        "Range": "1,450 - 1,500",
+        "Stability": "Underpaid For",
+        "Demand": "5",
+        "Rarity": "4",
+        "Origin": "Halloween 2026 (Item Pack)",
+        "Class": "Godly",
+        "Event": "Halloween",
+        "Year": "2026",
+        "Diff": "-50",
+        "PctChange": "-3.2%"
       },
       "Chroma Sands": {
         "Value": "850",
@@ -2224,7 +2174,7 @@
         "Diff": "-2",
         "PctChange": "-4.8%"
       },
-      "Chroma Elderwood Blade": {
+      "C. Elderwood Blade": {
         "Value": "37",
         "Stability": "Stable",
         "Demand": "1",
@@ -2308,7 +2258,7 @@
         "Origin": "Knife Box #4",
         "Class": "Godly",
         "Diff": "-2",
-        "PctChange": "-6.2%"
+        "PctChange": "-6.3%"
       },
       "Chroma Heat": {
         "Value": "28",
@@ -2454,8 +2404,8 @@
     },
     "Godlies": {
       "Traveler's Gun": {
-        "Value": "4400",
-        "Range": "4,300 - 4,400",
+        "Value": "4300",
+        "Range": "4,200 - 4,300",
         "Stability": "Underpaid For",
         "Demand": "5",
         "Rarity": "5",
@@ -2463,42 +2413,43 @@
         "Event": "Halloween",
         "Year": "2023",
         "Diff": "-100",
-        "PctChange": "-2.2%"
+        "PctChange": "-2.3%"
       },
       "Evergun": {
-        "Value": "3550",
-        "Range": "3,550 - 3,600",
-        "Stability": "Doing Well",
+        "Value": "3700",
+        "Range": "3,700 - 3,800",
+        "Stability": "Overpaid For",
         "Demand": "6",
         "Rarity": "4",
         "Origin": "Christmas 2023 (Gifting 100 Gifts)",
         "Event": "Christmas",
         "Year": "2023",
-        "Diff": "+50",
-        "PctChange": "+1.4%"
+        "Diff": "+75",
+        "PctChange": "+2.1%"
       },
       "Evergreen": {
-        "Value": "2850",
-        "Range": "2,850 - 3,000",
+        "Value": "3150",
+        "Range": "3,150 - 3,300",
         "Stability": "Overpaid For",
         "Demand": "6",
         "Rarity": "4",
         "Origin": "Christmas 2023 (Unboxed)",
         "Event": "Christmas",
         "Year": "2023",
-        "Diff": "+75",
-        "PctChange": "+2.7%"
+        "Diff": "+150",
+        "PctChange": "+5.0%"
       },
       "Constellation": {
-        "Value": "2500",
-        "Stability": "Stable",
-        "Demand": "5",
+        "Value": "2600",
+        "Range": "2,600 - 2,650",
+        "Stability": "Doing Well",
+        "Demand": "6",
         "Rarity": "4",
         "Origin": "Christmas 2024 (Unboxed)",
         "Event": "Christmas",
         "Year": "2024",
-        "Diff": "-50",
-        "PctChange": "-2.0%"
+        "Diff": "+50",
+        "PctChange": "+2.0%"
       },
       "Turkey": {
         "Value": "1950",
@@ -2522,17 +2473,6 @@
         "Diff": "-25",
         "PctChange": "-1.3%"
       },
-      "Vampire's Gun": {
-        "Value": "1850",
-        "Stability": "Stable",
-        "Demand": "5",
-        "Rarity": "4",
-        "Origin": "Halloween 2024 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2024",
-        "Diff": "-25",
-        "PctChange": "-1.3%"
-      },
       "Raygun": {
         "Value": "1850",
         "Stability": "Stable",
@@ -2543,6 +2483,17 @@
         "Year": "2025",
         "Diff": "-25",
         "PctChange": "-1.3%"
+      },
+      "Vampire's Gun": {
+        "Value": "1750",
+        "Stability": "Stable",
+        "Demand": "5",
+        "Rarity": "4",
+        "Origin": "Halloween 2024 (Unboxed)",
+        "Event": "Halloween",
+        "Year": "2024",
+        "Diff": "-50",
+        "PctChange": "-2.8%"
       },
       "Darkshot": {
         "Value": "1450",
@@ -2599,6 +2550,18 @@
         "Diff": "+25",
         "PctChange": "+2.9%"
       },
+      "Bauble": {
+        "Value": "850",
+        "Range": "850 - 900",
+        "Stability": "Doing Well",
+        "Demand": "6",
+        "Rarity": "4",
+        "Origin": "Christmas 2024 (Gifting 100 Gifts)",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Diff": "+25",
+        "PctChange": "+3.0%"
+      },
       "Sunrise": {
         "Value": "800",
         "Stability": "Stable",
@@ -2609,18 +2572,6 @@
         "Year": "2025",
         "Diff": "-25",
         "PctChange": "-3.0%"
-      },
-      "Bauble": {
-        "Value": "775",
-        "Range": "775 - 825",
-        "Stability": "Doing Well",
-        "Demand": "6",
-        "Rarity": "4",
-        "Origin": "Christmas 2024 (Gifting 100 Gifts)",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Diff": "+50",
-        "PctChange": "+6.9%"
       },
       "Sunset": {
         "Value": "650",
@@ -2719,7 +2670,7 @@
         "Event": "Easter",
         "Year": "2025",
         "Diff": "-5",
-        "PctChange": "-1.2%"
+        "PctChange": "-1.3%"
       },
       "Batwing": {
         "Value": "1000000",
@@ -2827,6 +2778,17 @@
         "Diff": "-5",
         "PctChange": "-2.9%"
       },
+      "Bat": {
+        "Value": "165",
+        "Stability": "Stable",
+        "Demand": "3",
+        "Rarity": "2",
+        "Origin": "Halloween 2022 (Zombie, Tier 20)",
+        "Event": "Halloween",
+        "Year": "2022",
+        "Diff": "+5",
+        "PctChange": "+3.1%"
+      },
       "Treat": {
         "Value": "155",
         "Stability": "Stable",
@@ -2838,17 +2800,6 @@
         "Diff": "-5",
         "PctChange": "-3.1%"
       },
-      "Bat": {
-        "Value": "155",
-        "Stability": "Stable",
-        "Demand": "3",
-        "Rarity": "2",
-        "Origin": "Halloween 2022 (Zombie, Tier 20)",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Diff": "+5",
-        "PctChange": "+3.3%"
-      },
       "Sweet": {
         "Value": "150",
         "Stability": "Stable",
@@ -2859,18 +2810,6 @@
         "Year": "2026",
         "Diff": "-5",
         "PctChange": "-3.2%"
-      },
-      "Embersickle": {
-        "Value": "130",
-        "Range": "125 - 135",
-        "Stability": "Fluctuating",
-        "Demand": "3",
-        "Rarity": "3",
-        "Origin": "Halloween 2026 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2026",
-        "Diff": "-5",
-        "PctChange": "-3.7%"
       },
       "Borealis": {
         "Value": "130",
@@ -2904,6 +2843,18 @@
         "Year": "2024",
         "Diff": "-5",
         "PctChange": "-3.7%"
+      },
+      "Embersickle": {
+        "Value": "125",
+        "Range": "120 - 130",
+        "Stability": "Fluctuating",
+        "Demand": "2",
+        "Rarity": "3",
+        "Origin": "Halloween 2026 (Unboxed)",
+        "Event": "Halloween",
+        "Year": "2026",
+        "Diff": "-5",
+        "PctChange": "-3.9%"
       },
       "Australis": {
         "Value": "125",
@@ -2941,15 +2892,16 @@
         "PctChange": "-4.0%"
       },
       "Candy": {
-        "Value": "90",
-        "Stability": "Stable",
-        "Demand": "2",
+        "Value": "100",
+        "Range": "100 - 120",
+        "Stability": "Doing Well",
+        "Demand": "3",
         "Rarity": "2",
         "Origin": "Christmas 2015 (Unboxed)",
         "Event": "Christmas",
         "Year": "2015",
         "Diff": "+5",
-        "PctChange": "+5.9%"
+        "PctChange": "+5.3%"
       },
       "Pearlshine": {
         "Value": "80",
@@ -2971,7 +2923,7 @@
         "Event": "Summer",
         "Year": "2024",
         "Diff": "-5",
-        "PctChange": "-6.2%"
+        "PctChange": "-6.3%"
       },
       "Beachy": {
         "Value": "65",
@@ -3132,7 +3084,7 @@
         "Event": "Christmas",
         "Year": "2015",
         "Diff": "-2",
-        "PctChange": "-6.2%"
+        "PctChange": "-6.3%"
       },
       "Green Luger": {
         "Value": "23",
@@ -4617,16 +4569,15 @@
       }
     },
     "Rares": {
-      "Cane (Knife) [XMAS2018]": {
-        "Value": "500",
+      "Cane (Knife)": {
+        "Value": "0.6",
         "Stability": "Stable",
-        "Demand": "4",
-        "Rarity": "5",
-        "Origin": "Christmas 2018 (Tier 30)",
+        "Demand": "1",
+        "Rarity": "3",
+        "Origin": "Christmas 2015 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2018",
-        "Diff": "-25",
-        "PctChange": "-4.8%"
+        "Year": "2015",
+        "PctChange": "0%"
       },
       "Dungeon": {
         "Value": "110",
@@ -5073,24 +5024,14 @@
         "Year": "2021",
         "PctChange": "0%"
       },
-      "Cane (Gun) [XMAS2015]": {
-        "Value": "0.6",
+      "Cane (Gun)": {
+        "Value": "0.45",
         "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
+        "Demand": "2",
+        "Rarity": "2",
+        "Origin": "Christmas 2018 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2015",
-        "PctChange": "0%"
-      },
-      "Cane (Knife) [XMAS2015]": {
-        "Value": "0.6",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2015",
+        "Year": "2018",
         "PctChange": "0%"
       },
       "Ginger (Gun)": {
@@ -5131,16 +5072,6 @@
         "Origin": "Easter 2023 (Egg Bingo)",
         "Event": "Easter",
         "Year": "2023",
-        "PctChange": "0%"
-      },
-      "Cane (Gun) [XMAS2018]": {
-        "Value": "0.45",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2018 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2018",
         "PctChange": "0%"
       },
       "Catseye (Gun)": {
@@ -5269,14 +5200,14 @@
         "Year": "2023",
         "PctChange": "0%"
       },
-      "Neon [XMAS2023]": {
-        "Value": "0.15",
+      "Neon": {
+        "Value": "0.06",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2023 (Tier 17)",
-        "Event": "Christmas",
-        "Year": "2023",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Summer 2025 (Unboxed)",
+        "Event": "Summer",
+        "Year": "2025",
         "PctChange": "0%"
       },
       "Candleflame (Gun)": {
@@ -5633,16 +5564,6 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Neon [SUMMER2025]": {
-        "Value": "0.06",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Summer 2025 (Unboxed)",
-        "Event": "Summer",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
       "Pier": {
         "Value": "0.06",
         "Stability": "Stable",
@@ -5954,38 +5875,35 @@
         "Diff": "+5",
         "PctChange": "+4.3%"
       },
-      "Gingerbread (Knife) [XMAS2019]": {
-        "Value": "85",
+      "Gingerbread (Knife)": {
+        "Value": "0.015",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2019 (Tier 9)",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Christmas 2025 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2019",
-        "Diff": "+5",
-        "PctChange": "+6.2%"
+        "Year": "2025",
+        "PctChange": "0%"
       },
-      "Sweater (Knife) [XMAS2018]": {
-        "Value": "60",
+      "Sweater (Knife)": {
+        "Value": "0.02",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2018 (Tier 14)",
+        "Demand": "1",
+        "Rarity": "2",
+        "Origin": "Christmas 2025 (Tier 14)",
         "Event": "Christmas",
-        "Year": "2018",
-        "Diff": "+5",
-        "PctChange": "+9.1%"
+        "Year": "2025",
+        "PctChange": "0%"
       },
-      "Snowflake (Knife) [XMAS2018]": {
-        "Value": "55",
+      "Snowflake (Knife)": {
+        "Value": "0.15",
         "Stability": "Stable",
         "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2018 (Tier 8)",
+        "Rarity": "3",
+        "Origin": "Christmas 2022 (Tier 13)",
         "Event": "Christmas",
-        "Year": "2018",
-        "Diff": "+5",
-        "PctChange": "+10.0%"
+        "Year": "2022",
+        "PctChange": "0%"
       },
       "Branches": {
         "Value": "45",
@@ -6062,17 +5980,6 @@
         "Diff": "+2",
         "PctChange": "+20.0%"
       },
-      "Gingerbread (Knife) [XMAS2020]": {
-        "Value": "10",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2020 (Tier 6)",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Diff": "+3",
-        "PctChange": "+42.9%"
-      },
       "Ghost": {
         "Value": "10",
         "Stability": "Stable",
@@ -6116,16 +6023,15 @@
         "Diff": "-2",
         "PctChange": "-28.6%"
       },
-      "Snowman (Gun) [XMAS2021]": {
-        "Value": "5",
+      "Snowman (Gun)": {
+        "Value": "0.6",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2021 (Tier 13)",
+        "Demand": "1",
+        "Rarity": "3",
+        "Origin": "Christmas 2015 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2021",
-        "Diff": "+2",
-        "PctChange": "+66.7%"
+        "Year": "2015",
+        "PctChange": "0%"
       },
       "Hazard (Gun)": {
         "Value": "5",
@@ -6149,16 +6055,15 @@
         "Diff": "-2",
         "PctChange": "-28.6%"
       },
-      "Gingerbread (Gun) [XMAS2020]": {
-        "Value": "3",
+      "Gingerbread (Gun)": {
+        "Value": "0.02",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2020 (Unboxed)",
+        "Demand": "1",
+        "Rarity": "2",
+        "Origin": "Christmas 2025 (Tier 16)",
         "Event": "Christmas",
-        "Year": "2020",
-        "Diff": "+1",
-        "PctChange": "+50.0%"
+        "Year": "2025",
+        "PctChange": "0%"
       },
       "Lantern": {
         "Value": "3",
@@ -6281,16 +6186,15 @@
         "Diff": "-1",
         "PctChange": "-33.3%"
       },
-      "Mummy (Gun) [HALLOWS2018]": {
-        "Value": "2",
+      "Mummy (Gun)": {
+        "Value": "0.02",
         "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Halloween 2018 (Tier 8)",
+        "Demand": "2",
+        "Rarity": "2",
+        "Origin": "Halloween 2020 (Unboxed)",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "-1",
-        "PctChange": "-33.3%"
+        "Year": "2020",
+        "PctChange": "0%"
       },
       "Potion (Gun)": {
         "Value": "2",
@@ -6325,17 +6229,6 @@
         "Diff": "+1",
         "PctChange": "0%"
       },
-      "Gingerbread (Gun) [XMAS2019]": {
-        "Value": "1",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2019 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Diff": "-1",
-        "PctChange": "-50.0%"
-      },
       "Frozen (Knife)": {
         "Value": "1",
         "Stability": "Stable",
@@ -6369,16 +6262,15 @@
         "Diff": "+0",
         "PctChange": "0%"
       },
-      "Mummy (Knife) [HALLOWS2018]": {
-        "Value": "1",
+      "Mummy (Knife)": {
+        "Value": "0.03",
         "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Halloween 2018 (Unboxed)",
+        "Demand": "2",
+        "Rarity": "2",
+        "Origin": "Halloween 2020 (Tier 6)",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "-1",
-        "PctChange": "-50.0%"
+        "Year": "2020",
+        "PctChange": "0%"
       },
       "Zombie (Knife)": {
         "Value": "1",
@@ -6434,24 +6326,14 @@
         "Year": "2015",
         "PctChange": "0%"
       },
-      "Snowman (Gun) [XMAS2015]": {
-        "Value": "0.6",
+      "Snowman (Knife)": {
+        "Value": "0.03",
         "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
+        "Demand": "2",
+        "Rarity": "2",
+        "Origin": "Christmas 2021 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2015",
-        "PctChange": "0%"
-      },
-      "Snowman (Knife) [XMAS2015]": {
-        "Value": "0.6",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2015",
+        "Year": "2021",
         "PctChange": "0%"
       },
       "Snowy": {
@@ -6464,24 +6346,24 @@
         "Year": "2015",
         "PctChange": "0%"
       },
-      "Wrapped (Gun) [XMAS2015]": {
-        "Value": "0.6",
+      "Wrapped (Gun)": {
+        "Value": "0.03",
         "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
+        "Demand": "2",
+        "Rarity": "2",
+        "Origin": "Christmas 2024 (Tier 12)",
         "Event": "Christmas",
-        "Year": "2015",
+        "Year": "2024",
         "PctChange": "0%"
       },
-      "Wrapped (Knife) [XMAS2015]": {
-        "Value": "0.6",
+      "Wrapped (Knife)": {
+        "Value": "0.015",
         "Stability": "Stable",
         "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Christmas 2015 (Unboxed)",
+        "Rarity": "1",
+        "Origin": "Christmas 2024 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2015",
+        "Year": "2024",
         "PctChange": "0%"
       },
       "Gifted": {
@@ -6520,16 +6402,6 @@
         "Origin": "Summer 2023 (Tier 8)",
         "Event": "Summer",
         "Year": "2023",
-        "PctChange": "0%"
-      },
-      "Snowflake (Knife) [XMAS2022]": {
-        "Value": "0.15",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2022 (Tier 13)",
-        "Event": "Christmas",
-        "Year": "2022",
         "PctChange": "0%"
       },
       "Wraiths (Knife)": {
@@ -6640,54 +6512,22 @@
         "Year": "2023",
         "PctChange": "0%"
       },
-      "Melon [SUMMER2023]": {
-        "Value": "0.03",
+      "Melon": {
+        "Value": "0.004",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Summer 2023 (Tier 7)",
-        "Event": "Summer",
-        "Year": "2023",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Knife Box #4",
         "PctChange": "0%"
       },
-      "Mummy (Knife) [HALLOWS2020]": {
-        "Value": "0.03",
+      "Snowflake (Gun)": {
+        "Value": "0.02",
         "Stability": "Stable",
         "Demand": "2",
         "Rarity": "2",
-        "Origin": "Halloween 2020 (Tier 6)",
-        "Event": "Halloween",
-        "Year": "2020",
-        "PctChange": "0%"
-      },
-      "Snowflake (Gun) [XMAS2018]": {
-        "Value": "0.03",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2018 (Unboxed)",
+        "Origin": "Christmas 2022 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2018",
-        "PctChange": "0%"
-      },
-      "Snowman (Knife) [XMAS2021]": {
-        "Value": "0.03",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2021 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
-      "Wrapped (Gun) [XMAS2024]": {
-        "Value": "0.03",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2024 (Tier 12)",
-        "Event": "Christmas",
-        "Year": "2024",
+        "Year": "2022",
         "PctChange": "0%"
       },
       "Frosty": {
@@ -6790,16 +6630,6 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Gingerbread (Gun) [XMAS2021]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2021 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
       "Monster": {
         "Value": "0.02",
         "Stability": "Stable",
@@ -6820,16 +6650,6 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Mummy (Gun) [HALLOWS2020]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Halloween 2020 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2020",
-        "PctChange": "0%"
-      },
       "Painted (Gun)": {
         "Value": "0.02",
         "Stability": "Stable",
@@ -6840,24 +6660,14 @@
         "Year": "2023",
         "PctChange": "0%"
       },
-      "Snowflake (Gun) [XMAS2022]": {
-        "Value": "0.02",
+      "Sweater (Gun)": {
+        "Value": "0.015",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2022 (Unboxed)",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Christmas 2025 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
-      "Sweater (Gun) [XMAS2018]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2018 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2018",
+        "Year": "2025",
         "PctChange": "0%"
       },
       "Witchbrew": {
@@ -6964,16 +6774,6 @@
         "Demand": "1",
         "Rarity": "2",
         "Origin": "Crafting",
-        "PctChange": "0%"
-      },
-      "Gingerbread (Gun) [XMAS2025]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2025 (Tier 16)",
-        "Event": "Christmas",
-        "Year": "2025",
         "PctChange": "0%"
       },
       "Glowy": {
@@ -7104,16 +6904,6 @@
         "Year": "2022",
         "PctChange": "0%"
       },
-      "Sweater (Knife) [XMAS2025]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2025 (Tier 14)",
-        "Event": "Christmas",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
       "Treats (Gun)": {
         "Value": "0.02",
         "Stability": "Stable",
@@ -7124,7 +6914,7 @@
         "Year": "2025",
         "PctChange": "0%"
       },
-      "Bats [HALLOWS2026]": {
+      "Bats": {
         "Value": "0.02",
         "Stability": "Stable",
         "Demand": "1",
@@ -7262,16 +7052,6 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Gingerbread (Knife) [XMAS2025]": {
-        "Value": "0.015",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2025 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
       "Glow": {
         "Value": "0.015",
         "Stability": "Stable",
@@ -7402,16 +7182,6 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Sweater (Gun) [XMAS2025]": {
-        "Value": "0.015",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2025 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
       "Treats (Knife)": {
         "Value": "0.015",
         "Stability": "Stable",
@@ -7449,16 +7219,6 @@
         "Rarity": "1",
         "Origin": "Halloween 2024 (Unboxed)",
         "Event": "Halloween",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Wrapped (Knife) [XMAS2024]": {
-        "Value": "0.015",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2024 (Unboxed)",
-        "Event": "Christmas",
         "Year": "2024",
         "PctChange": "0%"
       },
@@ -7632,14 +7392,6 @@
         "Origin": "Gun Box #2",
         "PctChange": "0%"
       },
-      "Melon": {
-        "Value": "0.004",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Knife Box #4",
-        "PctChange": "0%"
-      },
       "Missing": {
         "Value": "0.004",
         "Stability": "Stable",
@@ -7738,6 +7490,14 @@
       }
     },
     "Commons": {
+      "2015": {
+        "Value": "0.6",
+        "Stability": "Stable",
+        "Demand": "1",
+        "Rarity": "3",
+        "Origin": "Item Code (2K15)",
+        "PctChange": "0%"
+      },
       "Default Knife": {
         "Demand": "0",
         "Rarity": "0",
@@ -7766,16 +7526,15 @@
         "Diff": "-5",
         "PctChange": "-12.5%"
       },
-      "Bats (Knife) [HALLOWS2018]": {
-        "Value": "230",
+      "Bats (Knife)": {
+        "Value": "0.002",
         "Stability": "Stable",
-        "Demand": "3",
-        "Rarity": "5",
-        "Origin": "Halloween 2018 (Tier 5)",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Halloween 2024 (Unboxed)",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "-10",
-        "PctChange": "-4.2%"
+        "Year": "2024",
+        "PctChange": "0%"
       },
       "Gifts (Knife)": {
         "Value": "95",
@@ -7808,7 +7567,7 @@
         "Event": "Christmas",
         "Year": "2019",
         "Diff": "+5",
-        "PctChange": "+6.2%"
+        "PctChange": "+6.3%"
       },
       "Mummified": {
         "Value": "35",
@@ -7874,16 +7633,15 @@
         "Diff": "+5",
         "PctChange": "+25.0%"
       },
-      "Snowman (Gun) [XMAS2018]": {
-        "Value": "22",
+      "Snowman (Gun)": {
+        "Value": "0.015",
         "Stability": "Stable",
         "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2018 (Tier 4)",
+        "Rarity": "3",
+        "Origin": "Christmas 2022 (Tier 6)",
         "Event": "Christmas",
-        "Year": "2018",
-        "Diff": "-3",
-        "PctChange": "-12.0%"
+        "Year": "2022",
+        "PctChange": "0%"
       },
       "CandyCorn (2017)": {
         "Value": "22",
@@ -7967,16 +7725,15 @@
         "Diff": "+2",
         "PctChange": "+13.3%"
       },
-      "Coal (Knife) [XMAS2018]": {
-        "Value": "15",
+      "Coal (Knife)": {
+        "Value": "0.002",
         "Stability": "Stable",
         "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Christmas 2018 (Tier 2)",
+        "Rarity": "2",
+        "Origin": "Christmas 2022 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2018",
-        "Diff": "+3",
-        "PctChange": "+25.0%"
+        "Year": "2022",
+        "PctChange": "0%"
       },
       "Elf (Knife)": {
         "Value": "15",
@@ -8288,16 +8045,15 @@
         "Diff": "+1",
         "PctChange": "0%"
       },
-      "Bats (Gun) [HALLOWS2018]": {
-        "Value": "1",
+      "Bats (Gun)": {
+        "Value": "0.003",
         "Stability": "Stable",
         "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Halloween 2018 (Unboxed)",
+        "Rarity": "1",
+        "Origin": "Halloween 2024 (Tier 4)",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "-1",
-        "PctChange": "-50.0%"
+        "Year": "2024",
+        "PctChange": "0%"
       },
       "Grave (Gun)": {
         "Value": "1",
@@ -8403,14 +8159,6 @@
         "Origin": "Halloween 2019 (Tier 2)",
         "Event": "Halloween",
         "Year": "2019",
-        "PctChange": "0%"
-      },
-      "2015": {
-        "Value": "0.6",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "3",
-        "Origin": "Item Code (2K15)",
         "PctChange": "0%"
       },
       "Blossom": {
@@ -8769,16 +8517,6 @@
         "Year": "2020",
         "PctChange": "0%"
       },
-      "Coal (Knife) [XMAS2021]": {
-        "Value": "0.02",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2021 (Tier 3)",
-        "Event": "Christmas",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
       "Moon": {
         "Value": "0.02",
         "Stability": "Stable",
@@ -8836,16 +8574,6 @@
         "Rarity": "3",
         "Origin": "Halloween 2022 (Tier 6)",
         "Event": "Halloween",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
-      "Snowman (Gun) [XMAS2022]": {
-        "Value": "0.015",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2022 (Tier 6)",
-        "Event": "Christmas",
         "Year": "2022",
         "PctChange": "0%"
       },
@@ -8949,14 +8677,14 @@
         "Year": "2021",
         "PctChange": "0%"
       },
-      "Coal (Gun) [XMAS2018]": {
-        "Value": "0.01",
+      "Coal (Gun)": {
+        "Value": "0.003",
         "Stability": "Stable",
         "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Christmas 2018 (Unboxed)",
+        "Rarity": "2",
+        "Origin": "Christmas 2021 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2018",
+        "Year": "2021",
         "PctChange": "0%"
       },
       "Ghosts (2023)": {
@@ -8999,16 +8727,6 @@
         "Year": "2021",
         "PctChange": "0%"
       },
-      "Coal (Gun) [XMAS2022]": {
-        "Value": "0.01",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2022 (Tier 2)",
-        "Event": "Christmas",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
       "Ribbon": {
         "Value": "0.01",
         "Stability": "Stable",
@@ -9049,14 +8767,14 @@
         "Year": "2025",
         "PctChange": "0%"
       },
-      "Reindeer [XMAS2025]": {
-        "Value": "0.01",
+      "Reindeer": {
+        "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
         "Rarity": "1",
-        "Origin": "Christmas 2025 (Santa's Quest)",
+        "Origin": "Christmas 2024 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2025",
+        "Year": "2024",
         "PctChange": "0%"
       },
       "Candied (Gun)": {
@@ -9079,24 +8797,24 @@
         "Year": "2020",
         "PctChange": "0%"
       },
-      "Candy Corn (Gun) [HALLOWS2022]": {
-        "Value": "0.003",
+      "Candy Corn (Gun)": {
+        "Value": "0.002",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Halloween 2022 (Tier 3)",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Halloween 2024 (Unboxed)",
         "Event": "Halloween",
-        "Year": "2022",
+        "Year": "2024",
         "PctChange": "0%"
       },
-      "Candy Corn (Knife) [HALLOWS2020]": {
-        "Value": "0.003",
+      "Candy Corn (Knife)": {
+        "Value": "0.002",
         "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Halloween 2020 (Tier 2)",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Halloween 2025 (Unboxed)",
         "Event": "Halloween",
-        "Year": "2020",
+        "Year": "2025",
         "PctChange": "0%"
       },
       "Cane (Knife)": {
@@ -9127,16 +8845,6 @@
         "Origin": "Christmas 2017 (Unboxed)",
         "Event": "Christmas",
         "Year": "2017",
-        "PctChange": "0%"
-      },
-      "Coal (Gun) [XMAS2021]": {
-        "Value": "0.003",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2021 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2021",
         "PctChange": "0%"
       },
       "Cracks (Knife)": {
@@ -9219,14 +8927,14 @@
         "Year": "2018",
         "PctChange": "0%"
       },
-      "Snowman (Knife) [XMAS2018]": {
-        "Value": "0.003",
+      "Snowman (Knife)": {
+        "Value": "0.002",
         "Stability": "Stable",
-        "Demand": "2",
+        "Demand": "1",
         "Rarity": "2",
-        "Origin": "Christmas 2018 (Unboxed)",
+        "Origin": "Christmas 2022 (Unboxed)",
         "Event": "Christmas",
-        "Year": "2018",
+        "Year": "2022",
         "PctChange": "0%"
       },
       "Watcher (Gun)": {
@@ -9249,24 +8957,24 @@
         "Year": "2018",
         "PctChange": "0%"
       },
-      "Stickers (Gun) [SUMMER2023]": {
-        "Value": "0.003",
+      "Stickers (Gun)": {
+        "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Summer 2023 (Tier 3)",
-        "Event": "Summer",
-        "Year": "2023",
+        "Rarity": "1",
+        "Origin": "Christmas 2025 (Unboxed)",
+        "Event": "Christmas",
+        "Year": "2025",
         "PctChange": "0%"
       },
-      "Stickers (Knife) [XMAS2022]": {
-        "Value": "0.003",
+      "Stickers (Knife)": {
+        "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2022 (Tier 8)",
+        "Rarity": "1",
+        "Origin": "Christmas 2025 (Tier 2)",
         "Event": "Christmas",
-        "Year": "2022",
+        "Year": "2025",
         "PctChange": "0%"
       },
       "Wavy (Knife)": {
@@ -9276,16 +8984,6 @@
         "Rarity": "2",
         "Origin": "Easter 2024 (Tier 1)",
         "Event": "Easter",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Bats (Gun) [HALLOWS2024]": {
-        "Value": "0.003",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Tier 4)",
-        "Event": "Halloween",
         "Year": "2024",
         "PctChange": "0%"
       },
@@ -9309,27 +9007,7 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Candy Corn (Gun) [HALLOWS2025]": {
-        "Value": "0.003",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2025 (Tier 3)",
-        "Event": "Halloween",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Candy Corn (Knife) [HALLOWS2024]": {
-        "Value": "0.003",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Tier 2)",
-        "Event": "Halloween",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Candy Corn [HALLOWS2026]": {
+      "Candy Corn": {
         "Value": "0.003",
         "Stability": "Stable",
         "Demand": "1",
@@ -9439,16 +9117,6 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Candy Corn (Gun) [HALLOWS2020]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Halloween 2020 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2020",
-        "PctChange": "0%"
-      },
       "Carved (Knife)": {
         "Value": "0.002",
         "Stability": "Stable",
@@ -9457,16 +9125,6 @@
         "Origin": "Halloween 2020 (Unboxed)",
         "Event": "Halloween",
         "Year": "2020",
-        "PctChange": "0%"
-      },
-      "Coal (Knife) [XMAS2022]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "2",
-        "Origin": "Christmas 2022 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2022",
         "PctChange": "0%"
       },
       "Giftwrap": {
@@ -9499,16 +9157,6 @@
         "Year": "2020",
         "PctChange": "0%"
       },
-      "Candy Corn (Knife) [HALLOWS2022]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2022 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
       "Eyeball": {
         "Value": "0.002",
         "Stability": "Stable",
@@ -9519,56 +9167,6 @@
         "Year": "2022",
         "PctChange": "0%"
       },
-      "Snowman (Knife) [XMAS2022]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2022 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [HALLOWS2021]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2021 (Tier 3)",
-        "Event": "Halloween",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [XMAS2021]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2021 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [HALLOWS2021]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2021 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [XMAS2021]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Christmas 2021 (Tier 2)",
-        "Event": "Christmas",
-        "Year": "2021",
-        "PctChange": "0%"
-      },
       "Balloons": {
         "Value": "0.002",
         "Stability": "Stable",
@@ -9576,16 +9174,6 @@
         "Rarity": "1",
         "Origin": "Summer 2024 (Unboxed)",
         "Event": "Summer",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Bats (Knife) [HALLOWS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Unboxed)",
-        "Event": "Halloween",
         "Year": "2024",
         "PctChange": "0%"
       },
@@ -9619,27 +9207,7 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Candy Corn (Gun) [HALLOWS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Candy Corn (Knife) [HALLOWS2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2025 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "CandyCorn [HALLOWS2026]": {
+      "CandyCorn": {
         "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
@@ -9759,17 +9327,7 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Leaves [HALLOWS2023]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2023 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2023",
-        "PctChange": "0%"
-      },
-      "Leaves [SUMMER2025]": {
+      "Leaves": {
         "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
@@ -9829,16 +9387,6 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Reindeer": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2024 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
       "Sand": {
         "Value": "0.002",
         "Stability": "Stable",
@@ -9869,7 +9417,7 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Skulls [HALLOWS2026]": {
+      "Skulls": {
         "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
@@ -9949,127 +9497,7 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Stickers (Gun) [HALLOWS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [SUMMER2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Summer 2025 (Unboxed)",
-        "Event": "Summer",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [XMAS2022]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2022 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [XMAS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2024 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Stickers (Gun) [XMAS2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2025 (Unboxed)",
-        "Event": "Christmas",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [HALLOWS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2024 (Tier 6)",
-        "Event": "Halloween",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [SUMMER2023]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Summer 2023 (Tier 1)",
-        "Event": "Summer",
-        "Year": "2023",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [SUMMER2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Summer 2025 (Tier 4)",
-        "Event": "Summer",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [XMAS2024]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2024 (Tier 7)",
-        "Event": "Christmas",
-        "Year": "2024",
-        "PctChange": "0%"
-      },
-      "Stickers (Knife) [XMAS2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Christmas 2025 (Tier 2)",
-        "Event": "Christmas",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Stickers [HALLOWS2022]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2022 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2022",
-        "PctChange": "0%"
-      },
-      "Stickers [HALLOWS2025]": {
-        "Value": "0.002",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "1",
-        "Origin": "Halloween 2025 (Unboxed)",
-        "Event": "Halloween",
-        "Year": "2025",
-        "PctChange": "0%"
-      },
-      "Stickers [THANKSGIVING2025]": {
+      "Stickers": {
         "Value": "0.002",
         "Stability": "Stable",
         "Demand": "1",
@@ -10657,17 +10085,17 @@
         "Diff": "-25",
         "PctChange": "-4.0%"
       },
-      "Blue Pumpkin [HALLOWS2018]": {
-        "Value": "220",
+      "Blue Pumpkin": {
+        "Value": "1",
         "Stability": "Stable",
-        "Demand": "3",
-        "Rarity": "4",
-        "Origin": "Halloween 2018 (Tier 18)",
-        "Class": "Common",
+        "Demand": "1",
+        "Rarity": "2",
+        "Origin": "Halloween 2019 (Tier 9)",
+        "Class": "Uncommon",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "+10",
-        "PctChange": "+4.8%"
+        "Year": "2019",
+        "Diff": "-1",
+        "PctChange": "-50.0%"
       },
       "Dogey": {
         "Value": "140",
@@ -10679,17 +10107,18 @@
         "Diff": "-10",
         "PctChange": "-6.7%"
       },
-      "Red Pumpkin [HALLOWS2018]": {
-        "Value": "120",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2018 (Tier 12)",
-        "Class": "Common",
+      "Red Pumpkin": {
+        "Value": "3",
+        "Range": "2 - 3",
+        "Stability": "Underpaid For",
+        "Demand": "1",
+        "Rarity": "2",
+        "Origin": "Halloween 2019 (Tier 28)",
+        "Class": "Rare",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "+5",
-        "PctChange": "+4.3%"
+        "Year": "2019",
+        "Diff": "-1",
+        "PctChange": "-25.0%"
       },
       "Black Cat": {
         "Value": "75",
@@ -10703,17 +10132,18 @@
         "Diff": "+5",
         "PctChange": "+7.1%"
       },
-      "Green Pumpkin [HALLOWS2018]": {
-        "Value": "60",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2018 (Tier 9)",
-        "Class": "Common",
+      "Green Pumpkin": {
+        "Value": "3",
+        "Range": "2 - 3",
+        "Stability": "Underpaid For",
+        "Demand": "1",
+        "Rarity": "2",
+        "Origin": "Halloween 2019 (Tier 20)",
+        "Class": "Rare",
         "Event": "Halloween",
-        "Year": "2018",
-        "Diff": "+5",
-        "PctChange": "+9.1%"
+        "Year": "2019",
+        "Diff": "-1",
+        "PctChange": "-25.0%"
       },
       "Piggy": {
         "Value": "55",
@@ -10761,18 +10191,6 @@
         "Diff": "+5",
         "PctChange": "+25.0%"
       },
-      "Red Pumpkin [HALLOWS2020]": {
-        "Value": "20",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2020 (Tier 26)",
-        "Class": "Legendary",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Diff": "-2",
-        "PctChange": "-9.1%"
-      },
       "Mr. Snowman": {
         "Value": "20",
         "Stability": "Stable",
@@ -10785,18 +10203,6 @@
         "Diff": "+2",
         "PctChange": "+11.1%"
       },
-      "Red Pumpkin [HALLOWS2021]": {
-        "Value": "17",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2021 (Tier 27)",
-        "Class": "Legendary",
-        "Event": "Halloween",
-        "Year": "2021",
-        "Diff": "-1",
-        "PctChange": "-5.6%"
-      },
       "Skully": {
         "Value": "15",
         "Stability": "Stable",
@@ -10808,42 +10214,6 @@
         "Year": "2021",
         "Diff": "+3",
         "PctChange": "+25.0%"
-      },
-      "Green Pumpkin [HALLOWS2020]": {
-        "Value": "12",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2020 (Tier 18)",
-        "Class": "Rare",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Diff": "-1",
-        "PctChange": "-7.7%"
-      },
-      "Green Pumpkin [HALLOWS2021]": {
-        "Value": "10",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "4",
-        "Origin": "Halloween 2021 (Tier 17)",
-        "Class": "Rare",
-        "Event": "Halloween",
-        "Year": "2021",
-        "Diff": "-2",
-        "PctChange": "-16.7%"
-      },
-      "Blue Pumpkin [HALLOWS2020]": {
-        "Value": "7",
-        "Stability": "Stable",
-        "Demand": "2",
-        "Rarity": "3",
-        "Origin": "Halloween 2020 (Tier 12)",
-        "Class": "Uncommon",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Diff": "-1",
-        "PctChange": "-12.5%"
       },
       "<3": {
         "Value": "7",
@@ -10925,19 +10295,6 @@
         "Diff": "-1",
         "PctChange": "-25.0%"
       },
-      "Green Pumpkin [HALLOWS2019]": {
-        "Value": "3",
-        "Range": "2 - 3",
-        "Stability": "Underpaid For",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2019 (Tier 20)",
-        "Class": "Rare",
-        "Event": "Halloween",
-        "Year": "2019",
-        "Diff": "-1",
-        "PctChange": "-25.0%"
-      },
       "Jetstream": {
         "Value": "3",
         "Range": "2 - 3",
@@ -10982,7 +10339,7 @@
         "Diff": "-1",
         "PctChange": "-25.0%"
       },
-      "Purple Pumpkin [HALLOWS2018]": {
+      "Purple Pumpkin": {
         "Value": "3",
         "Range": "2 - 3",
         "Stability": "Underpaid For",
@@ -10992,19 +10349,6 @@
         "Class": "Common",
         "Event": "Halloween",
         "Year": "2018",
-        "Diff": "-1",
-        "PctChange": "-25.0%"
-      },
-      "Red Pumpkin [HALLOWS2019]": {
-        "Value": "3",
-        "Range": "2 - 3",
-        "Stability": "Underpaid For",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2019 (Tier 28)",
-        "Class": "Rare",
-        "Event": "Halloween",
-        "Year": "2019",
         "Diff": "-1",
         "PctChange": "-25.0%"
       },
@@ -11101,18 +10445,6 @@
         "Class": "Common",
         "Diff": "+0",
         "PctChange": "0%"
-      },
-      "Blue Pumpkin [HALLOWS2019]": {
-        "Value": "1",
-        "Stability": "Stable",
-        "Demand": "1",
-        "Rarity": "2",
-        "Origin": "Halloween 2019 (Tier 9)",
-        "Class": "Uncommon",
-        "Event": "Halloween",
-        "Year": "2019",
-        "Diff": "-1",
-        "PctChange": "-50.0%"
       },
       "Carrot Bunny": {
         "Value": "0.45",
