@@ -5628,7 +5628,7 @@
         "Year": "2026",
         "PctChange": "0%"
       },
-      "Neon": {
+      "Neon (Summer 25)": {
         "Value": "x2 T1 Rares",
         "Stability": "Stable",
         "Demand": "1",
@@ -6635,7 +6635,7 @@
         "Year": "2023",
         "PctChange": "0%"
       },
-      "Melon": {
+      "Melon (Summer 23)": {
         "Value": "x1 T1 Rare",
         "Stability": "Stable",
         "Demand": "2",
@@ -7625,6 +7625,14 @@
         "Demand": "1",
         "Rarity": "1",
         "Origin": "Gun Box #2",
+        "PctChange": "0%"
+      },
+      "Melon": {
+        "Value": "x4 T1 Commons",
+        "Stability": "Stable",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Knife Box #4",
         "PctChange": "0%"
       },
       "Missing": {
