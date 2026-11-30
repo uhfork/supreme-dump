@@ -1,5 +1,611 @@
 {
   "29/11/2026": {
+    "Uniques": {
+      "Corrupt": {
+        "Value": "230",
+        "Stability": "Stable",
+        "Demand": "3",
+        "Rarity": "3",
+        "Origin": "Data Loss from MM1 - MM2 Update",
+        "Diff": "-10",
+        "PctChange": "-4.2%"
+      },
+      "slouse's Clown Gun": {
+        "Demand": "11",
+        "Rarity": "11",
+        "Origin": "Gift From Nikilis",
+        "Owner": "slouse"
+      },
+      "slouse's Clown Knife": {
+        "Demand": "11",
+        "Rarity": "11",
+        "Origin": "Gift From Nikilis",
+        "Owner": "slouse"
+      },
+      "Sharkseeker": {
+        "Rarity": "6",
+        "Origin": "Nerf x Roblox Promo"
+      },
+      "Dartbringer": {
+        "Rarity": "7",
+        "Origin": "Nerf x Roblox Promo"
+      },
+      "Gold Candy": {
+        "Origin": "Christmas 2017 LB",
+        "Event": "Christmas",
+        "Year": "2017",
+        "Owner": "zLordKillerz"
+      },
+      "Gold Hallow": {
+        "Origin": "Halloween 2018 LB",
+        "Event": "Halloween",
+        "Year": "2018",
+        "Owner": "Else8888"
+      },
+      "Gold Sugar": {
+        "Origin": "Christmas 2018 LB",
+        "Event": "Christmas",
+        "Year": "2018",
+        "Owner": "d0wnfalling"
+      },
+      "Gold Elderwood Gun": {
+        "Origin": "Halloween 2019 LB",
+        "Event": "Halloween",
+        "Year": "2019",
+        "Owner": "ironjenjin"
+      },
+      "Gold Minty": {
+        "Origin": "Christmas 2019 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "vFad4d"
+      },
+      "Gold Logchopper": {
+        "Origin": "Christmas 2019 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "Hippocritical"
+      },
+      "Gold Vamp's Edge": {
+        "Origin": "Halloween 2020 LB",
+        "Event": "Halloween",
+        "Year": "2020",
+        "Owner": "ironjenjin"
+      },
+      "Gold Iceblaster": {
+        "Origin": "Christmas 2020 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "SimplyALemon"
+      },
+      "Gold Icebreaker": {
+        "Origin": "Christmas 2020 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "Hippocritical"
+      },
+      "Gold Harvester": {
+        "Origin": "Halloween 2021 LB",
+        "Event": "Halloween",
+        "Year": "2021",
+        "Owner": "Songbreeze15"
+      },
+      "Gold Swirly Gun": {
+        "Origin": "Christmas 2021 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "SimplyALemon"
+      },
+      "Gold Swirly Knife": {
+        "Origin": "Christmas 2021 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "AstropIuto"
+      },
+      "Gold Elderwood Knife": {
+        "Origin": "Halloween 2022 LB",
+        "Event": "Halloween",
+        "Year": "2022",
+        "Owner": "AstropIuto"
+      },
+      "Gold Icecrusher": {
+        "Origin": "Christmas 2022 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "SimplyALemon"
+      },
+      "Gold Icepiercer": {
+        "Origin": "Christmas 2022 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "HellishDespair"
+      },
+      "Gold Traveler's": {
+        "Origin": "Halloween 2023 LB",
+        "Event": "Halloween",
+        "Year": "2023",
+        "Owner": "StreamSpeed"
+      },
+      "Gold Gingerscythe": {
+        "Origin": "Christmas 2023 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "SimplyALemon"
+      },
+      "Gold Gingerscope": {
+        "Origin": "Christmas 2023 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "StreamSpeed"
+      },
+      "Gold Vampire's Axe": {
+        "Origin": "Halloween 2024 LB",
+        "Event": "Halloween",
+        "Year": "2024",
+        "Owner": "semhsr"
+      },
+      "Gold Constellation": {
+        "Origin": "Christmas 2024 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "n9ughty"
+      },
+      "Gold Celestial": {
+        "Origin": "Christmas 2024 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "SnakeKing0705"
+      },
+      "Gold Synthwave": {
+        "Origin": "Summer 2025 LB",
+        "Event": "Summer",
+        "Year": "2025",
+        "Owner": "SnakeKing0705"
+      },
+      "Gold Raygun": {
+        "Origin": "Halloween 2025 LB",
+        "Event": "Halloween",
+        "Year": "2025",
+        "Owner": "Walrus8495"
+      },
+      "Gold Snow Dagger": {
+        "Origin": "Christmas 2025 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "NiksPeak"
+      },
+      "Gold Snowcannon": {
+        "Origin": "Christmas 2025 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "Solzifyy"
+      },
+      "Silver Candy": {
+        "Origin": "Christmas 2017 LB",
+        "Event": "Christmas",
+        "Year": "2017",
+        "Owner": "DreamfulBella"
+      },
+      "Silver Hallow": {
+        "Origin": "Halloween 2018 LB",
+        "Event": "Halloween",
+        "Year": "2018",
+        "Owner": "Chowinz"
+      },
+      "Silver Sugar": {
+        "Origin": "Christmas 2018 LB",
+        "Event": "Christmas",
+        "Year": "2018",
+        "Owner": "mfdubs"
+      },
+      "Silver Elderwood Gun": {
+        "Origin": "Halloween 2019 LB",
+        "Event": "Halloween",
+        "Year": "2019",
+        "Owner": "Dheawalker"
+      },
+      "Silver Minty": {
+        "Origin": "Christmas 2019 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "DreamfulBella"
+      },
+      "Silver Logchopper": {
+        "Origin": "Christmas 2019 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "ChrisPatron"
+      },
+      "Silver Vamp's Edge": {
+        "Origin": "Halloween 2020 LB",
+        "Event": "Halloween",
+        "Year": "2020",
+        "Owner": "ImFaire"
+      },
+      "Silver Iceblaster": {
+        "Origin": "Christmas 2020 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "LightenAli"
+      },
+      "Silver Icebreaker": {
+        "Origin": "Christmas 2020 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "ironjenjin"
+      },
+      "Silver Harvester": {
+        "Origin": "Halloween 2021 LB",
+        "Event": "Halloween",
+        "Year": "2021",
+        "Owner": "ChrisPatron"
+      },
+      "Silver Swirly Gun": {
+        "Origin": "Christmas 2021 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "sirehns"
+      },
+      "Silver Swirly Knife": {
+        "Origin": "Christmas 2021 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "iGoa_t"
+      },
+      "Silver Elderwood Knife": {
+        "Origin": "Halloween 2022 LB",
+        "Event": "Halloween",
+        "Year": "2022",
+        "Owner": "MorallyLow"
+      },
+      "Silver Icecrusher": {
+        "Origin": "Christmas 2022 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "sirehns"
+      },
+      "Silver Icepiercer": {
+        "Origin": "Christmas 2022 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "A_DawgFTW"
+      },
+      "Silver Traveler's": {
+        "Origin": "Halloween 2023 LB",
+        "Event": "Halloween",
+        "Year": "2023",
+        "Owner": "Slain_xz"
+      },
+      "Silver Gingerscythe": {
+        "Origin": "Christmas 2023 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "sirehns"
+      },
+      "Silver Gingerscope": {
+        "Origin": "Christmas 2023 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "Steadfast984O7"
+      },
+      "Silver Vampire's Axe": {
+        "Origin": "Halloween 2024 LB",
+        "Event": "Halloween",
+        "Year": "2024",
+        "Owner": "2huYui"
+      },
+      "Silver Constellation": {
+        "Origin": "Christmas 2024 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "fateoftheworldlol"
+      },
+      "Silver Celestial": {
+        "Origin": "Christmas 2024 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "Mrt_Tiago"
+      },
+      "Silver Synthwave": {
+        "Origin": "Summer 2025 LB",
+        "Event": "Summer",
+        "Year": "2025",
+        "Owner": "Walrus8495"
+      },
+      "Silver Raygun": {
+        "Origin": "Halloween 2025 LB",
+        "Event": "Halloween",
+        "Year": "2025",
+        "Owner": "Ninfiaa"
+      },
+      "Silver Snow Dagger": {
+        "Origin": "Christmas 2025 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "01_2027"
+      },
+      "Silver Snowcannon": {
+        "Origin": "Christmas 2025 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "Nathiyus"
+      },
+      "Bronze Candy": {
+        "Origin": "Christmas 2017 LB",
+        "Event": "Christmas",
+        "Year": "2017",
+        "Owner": "x808z"
+      },
+      "Bronze Hallow": {
+        "Origin": "Halloween 2018 LB",
+        "Event": "Halloween",
+        "Year": "2018",
+        "Owner": "Never_Again101"
+      },
+      "Bronze Sugar": {
+        "Origin": "Christmas 2018 LB",
+        "Event": "Christmas",
+        "Year": "2018",
+        "Owner": "OverseerGreenEye1"
+      },
+      "Bronze Elderwood Gun": {
+        "Origin": "Halloween 2019 LB",
+        "Event": "Halloween",
+        "Year": "2019",
+        "Owner": "Chowinz"
+      },
+      "Bronze Minty": {
+        "Origin": "Christmas 2019 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "proto_fox"
+      },
+      "Bronze Logchopper": {
+        "Origin": "Christmas 2019 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2019",
+        "Owner": "dedpvp"
+      },
+      "Bronze Vamp's Edge": {
+        "Origin": "Halloween 2020 LB",
+        "Event": "Halloween",
+        "Year": "2020",
+        "Owner": "GalaxyPhoenixFlames"
+      },
+      "Bronze Iceblaster": {
+        "Origin": "Christmas 2020 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "aHappyBlaze"
+      },
+      "Bronze Icebreaker": {
+        "Origin": "Christmas 2020 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2020",
+        "Owner": "Avwwie"
+      },
+      "Bronze Harvester": {
+        "Origin": "Halloween 2021 LB",
+        "Event": "Halloween",
+        "Year": "2021",
+        "Owner": "dedpvp"
+      },
+      "Bronze Swirly Gun": {
+        "Origin": "Christmas 2021 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "supscapes"
+      },
+      "Bronze Swirly Knife": {
+        "Origin": "Christmas 2021 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2021",
+        "Owner": "supscapes"
+      },
+      "Bronze Elderwood Knife": {
+        "Origin": "Halloween 2022 LB",
+        "Event": "Halloween",
+        "Year": "2022",
+        "Owner": "Maliviolent"
+      },
+      "Bronze Icecrusher": {
+        "Origin": "Christmas 2022 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "Bmat213"
+      },
+      "Bronze Icepiercer": {
+        "Origin": "Christmas 2022 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2022",
+        "Owner": "StreamSpeed"
+      },
+      "Bronze Traveler's": {
+        "Origin": "Halloween 2023 LB",
+        "Event": "Halloween",
+        "Year": "2023",
+        "Owner": "semhsr"
+      },
+      "Bronze Gingerscythe": {
+        "Origin": "Christmas 2023 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "luckyyloll"
+      },
+      "Bronze Gingerscope": {
+        "Origin": "Christmas 2023 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2023",
+        "Owner": "Maliviolent"
+      },
+      "Bronze Vampire's Axe": {
+        "Origin": "Halloween 2024 LB",
+        "Event": "Halloween",
+        "Year": "2024",
+        "Owner": "StreamSpeed"
+      },
+      "Bronze Constellation": {
+        "Origin": "Christmas 2024 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "CoolBoyAwesome553"
+      },
+      "Bronze Celestial": {
+        "Origin": "Christmas 2024 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2024",
+        "Owner": "Walrus8495"
+      },
+      "Bronze Synthwave": {
+        "Origin": "Summer 2025 LB",
+        "Event": "Summer",
+        "Year": "2025",
+        "Owner": "Maliviolent"
+      },
+      "Bronze Raygun": {
+        "Origin": "Halloween 2025 LB",
+        "Event": "Halloween",
+        "Year": "2025",
+        "Owner": "doublehdude2"
+      },
+      "Bronze Snow Dagger": {
+        "Origin": "Christmas 2025 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "n9ughty"
+      },
+      "Bronze Snowcannon": {
+        "Origin": "Christmas 2025 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2025",
+        "Owner": "Rotanix"
+      },
+      "Blue Candy": {
+        "Origin": "Christmas 2017 LB",
+        "Event": "Christmas",
+        "Year": "2017"
+      },
+      "Red Hallow": {
+        "Origin": "Halloween 2018 LB",
+        "Event": "Halloween",
+        "Year": "2018"
+      },
+      "Blue Sugar": {
+        "Origin": "Christmas 2018 LB",
+        "Event": "Christmas",
+        "Year": "2018"
+      },
+      "Blue Elderwood Gun": {
+        "Origin": "Halloween 2019 LB",
+        "Event": "Halloween",
+        "Year": "2019"
+      },
+      "Blue Minty": {
+        "Origin": "Christmas 2019 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2019"
+      },
+      "Blue Logchopper": {
+        "Origin": "Christmas 2019 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2019"
+      },
+      "Blue Vamp's Edge": {
+        "Origin": "Halloween 2020 LB",
+        "Event": "Halloween",
+        "Year": "2020"
+      },
+      "Red Iceblaster": {
+        "Origin": "Christmas 2020 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2020"
+      },
+      "Red Icebreaker": {
+        "Origin": "Christmas 2020 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2020"
+      },
+      "Blue Harvester": {
+        "Origin": "Halloween 2021 LB",
+        "Event": "Halloween",
+        "Year": "2021"
+      },
+      "Blue Swirly Gun": {
+        "Origin": "Christmas 2021 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2021"
+      },
+      "Blue Swirly Knife": {
+        "Origin": "Christmas 2021 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2021"
+      },
+      "Blue Elderwood Knife": {
+        "Origin": "Halloween 2022 LB",
+        "Event": "Halloween",
+        "Year": "2022"
+      },
+      "Red Icecrusher": {
+        "Origin": "Christmas 2022 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2022"
+      },
+      "Red Icepiercer": {
+        "Origin": "Christmas 2022 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2022"
+      },
+      "Red Traveler's": {
+        "Origin": "Halloween 2023 LB",
+        "Event": "Halloween",
+        "Year": "2023"
+      },
+      "Blue Gingerscythe": {
+        "Origin": "Christmas 2023 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2023"
+      },
+      "Blue Gingerscope": {
+        "Origin": "Christmas 2023 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2023"
+      },
+      "Purple Vampire's Axe": {
+        "Origin": "Halloween 2024 LB",
+        "Event": "Halloween",
+        "Year": "2024"
+      },
+      "Red Constellation": {
+        "Origin": "Christmas 2024 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2024"
+      },
+      "Red Celestial": {
+        "Origin": "Christmas 2024 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2024"
+      },
+      "Blue Synthwave": {
+        "Origin": "Summer 2025 LB",
+        "Event": "Summer",
+        "Year": "2025"
+      },
+      "Red Raygun": {
+        "Origin": "Halloween 2025 LB",
+        "Event": "Halloween",
+        "Year": "2025"
+      },
+      "Red Snow Dagger": {
+        "Origin": "Christmas 2025 Gifting LB",
+        "Event": "Christmas",
+        "Year": "2025"
+      },
+      "Red Snowcannon": {
+        "Origin": "Christmas 2025 Tokens LB",
+        "Event": "Christmas",
+        "Year": "2025"
+      }
+    },
     "Sets": {
       "Chroma Ever Set": {
         "Value": "104K",
@@ -574,7 +1180,7 @@
         "PctChange": "-4.0%",
         "Contains": "Cookiecane, Gingermint"
       },
-      "Pumpkin Set": {
+      "Pumpkin Set (2018)": {
         "Value": "403",
         "Range": "402 - 403",
         "Stability": "Underpaid For",
@@ -582,7 +1188,7 @@
         "Rarity": "4",
         "Diff": "-1",
         "PctChange": "-0.3%",
-        "Contains": "Blue Pumpkin (Hallows 18), Green Pumpkin (Hallows 18), Purple Pumpkin (Hallows 18), Red Pumpkin (Hallows 18)"
+        "Contains": "Blue Pumpkin, Green Pumpkin, Purple Pumpkin, Red Pumpkin"
       },
       "Latte Set": {
         "Value": "280",
@@ -600,7 +1206,7 @@
         "Rarity": "5",
         "Diff": "-10",
         "PctChange": "-4.2%",
-        "Contains": "Bats Gun (Hallows 18), Bats Knife (Hallows 18)"
+        "Contains": "Bats Gun, Bats Knife"
       },
       "Zombified Set": {
         "Value": "135",
@@ -618,7 +1224,7 @@
         "Rarity": "4",
         "Diff": "+5",
         "PctChange": "+6.2%",
-        "Contains": "Gingerbread Knife (Xmas 19), Gingerbread Gun (Xmas 19)"
+        "Contains": "Gingerbread Knife, Gingerbread Gun"
       },
       "Dark Set (Rare)": {
         "Value": "66",
@@ -656,7 +1262,7 @@
         "PctChange": "-8.6%",
         "Contains": "Traveler Gun, Traveler Knife"
       },
-      "Aurora Set (Legendary)": {
+      "Aurora Set (Legend.)": {
         "Value": "48",
         "Stability": "Stable",
         "Demand": "2",
@@ -665,7 +1271,7 @@
         "PctChange": "-9.4%",
         "Contains": "Aurora Gun, Aurora Knife"
       },
-      "Vampire Set (Legendary)": {
+      "Vampire Set (Legend.)": {
         "Value": "48",
         "Stability": "Stable",
         "Demand": "2",
@@ -681,7 +1287,7 @@
         "Rarity": "4",
         "Diff": "-3",
         "PctChange": "-7.1%",
-        "Contains": "Blue Pumpkin (Hallows 20), Green Pumpkin (Hallows 20), Red Pumpkin (Hallows 20)"
+        "Contains": "Blue Pumpkin, Green Pumpkin, Red Pumpkin"
       },
       "Pumpkin Set (2021)": {
         "Value": "32",
@@ -690,7 +1296,7 @@
         "Rarity": "4",
         "Diff": "-3",
         "PctChange": "-8.6%",
-        "Contains": "Green Pumpkin (Hallows 21), Red Pumpkin (Hallows 21), Shadow Pumpkin"
+        "Contains": "Green Pumpkin, Red Pumpkin, Shadow Pumpkin"
       },
       "Wrap Set": {
         "Value": "24",
@@ -745,7 +1351,7 @@
         "Rarity": "2",
         "Diff": "-2",
         "PctChange": "-22.2%",
-        "Contains": "Blue Pumpkin (Hallows 19), Green Pumpkin (Hallows 19), Red Pumpkin (Hallows 19)"
+        "Contains": "Blue Pumpkin, Green Pumpkin, Red Pumpkin"
       },
       "Icedriller Set": {
         "Value": "6",
@@ -765,7 +1371,7 @@
         "PctChange": "-25.0%",
         "Contains": "Blue Elite, Green Elite"
       },
-      "Santa's Set (Legendary)": {
+      "Santa's Set (Legend.)": {
         "Value": "6",
         "Stability": "Stable",
         "Demand": "1",
@@ -872,7 +1478,7 @@
         "Rarity": "3",
         "Diff": "-1",
         "PctChange": "-25.0%",
-        "Contains": "Mummy Gun (Hallows 18), Mummy Knife (Hallows 18)"
+        "Contains": "Mummy Gun, Mummy Knife"
       },
       "Grave Set": {
         "Value": "2",
@@ -1047,589 +1653,6 @@
         "Diff": "-5",
         "PctChange": "-0.9%",
         "Contains": "Chroma Boneblade, Chroma Darkbringer, Chroma Deathshard, Chroma Fang, Chroma Gingerblade, Chroma Gemstone, Chroma Heat, Chroma Laser, Chroma Lightbringer, Chroma Luger, Chroma Saw, Chroma Seer, Chroma Shark, Chroma Slasher, Chroma Tides"
-      }
-    },
-    "Uniques": {
-      "Corrupt": {
-        "Value": "230",
-        "Stability": "Stable",
-        "Demand": "3",
-        "Rarity": "3",
-        "Origin": "Data Loss from MM1 - MM2 Update",
-        "Diff": "-10",
-        "PctChange": "-4.2%"
-      },
-      "slouse's Clown Gun": {
-        "Demand": "11",
-        "Rarity": "11",
-        "Origin": "Gift From Nikilis",
-        "Owner": "slouse"
-      },
-      "slouse's Clown Knife": {
-        "Demand": "11",
-        "Rarity": "11",
-        "Origin": "Gift From Nikilis",
-        "Owner": "slouse"
-      },
-      "Sharkseeker": {
-        "Rarity": "6",
-        "Origin": "Nerf x Roblox Promo"
-      },
-      "Dartbringer": {
-        "Rarity": "7",
-        "Origin": "Nerf x Roblox Promo"
-      },
-      "Gold Candy": {
-        "Origin": "Christmas 2017 LB",
-        "Event": "Christmas",
-        "Year": "2017",
-        "Owner": "zLordKillerz"
-      },
-      "Gold Hallow": {
-        "Origin": "Halloween 2018 LB",
-        "Event": "Halloween",
-        "Year": "2018",
-        "Owner": "Else8888"
-      },
-      "Gold Sugar": {
-        "Origin": "Christmas 2018 LB",
-        "Event": "Christmas",
-        "Year": "2018",
-        "Owner": "d0wnfalling"
-      },
-      "Gold Elderwood (Hallows 19)": {
-        "Origin": "Halloween 2019 LB",
-        "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "ironjenjin"
-      },
-      "Gold Minty": {
-        "Origin": "Christmas 2019 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "vFad4d"
-      },
-      "Gold Logchopper": {
-        "Origin": "Christmas 2019 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "Hippocritical"
-      },
-      "Gold Vamp's Edge": {
-        "Origin": "Halloween 2020 LB",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Owner": "ironjenjin"
-      },
-      "Gold Iceblaster": {
-        "Origin": "Christmas 2020 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "SimplyALemon"
-      },
-      "Gold Icebreaker": {
-        "Origin": "Christmas 2020 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "Hippocritical"
-      },
-      "Gold Harvester": {
-        "Origin": "Halloween 2021 LB",
-        "Event": "Halloween",
-        "Year": "2021",
-        "Owner": "Songbreeze15"
-      },
-      "Gold Swirly (Xmas 21)": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "SimplyALemon"
-      },
-      "Gold Elderwood (Hallows 22)": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Owner": "AstropIuto"
-      },
-      "Gold Icecrusher": {
-        "Origin": "Christmas 2022 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "SimplyALemon"
-      },
-      "Gold Icepiercer": {
-        "Origin": "Christmas 2022 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "HellishDespair"
-      },
-      "Gold Traveler's": {
-        "Origin": "Halloween 2023 LB",
-        "Event": "Halloween",
-        "Year": "2023",
-        "Owner": "StreamSpeed"
-      },
-      "Gold Gingerscythe": {
-        "Origin": "Christmas 2023 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "SimplyALemon"
-      },
-      "Gold Gingerscope": {
-        "Origin": "Christmas 2023 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "StreamSpeed"
-      },
-      "Gold Vampire's Axe": {
-        "Origin": "Halloween 2024 LB",
-        "Event": "Halloween",
-        "Year": "2024",
-        "Owner": "semhsr"
-      },
-      "Gold Constellation": {
-        "Origin": "Christmas 2024 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "n9ughty"
-      },
-      "Gold Celestial": {
-        "Origin": "Christmas 2024 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "SnakeKing0705"
-      },
-      "Gold Synthwave": {
-        "Origin": "Summer 2025 LB",
-        "Event": "Summer",
-        "Year": "2025",
-        "Owner": "SnakeKing0705"
-      },
-      "Gold Raygun": {
-        "Origin": "Halloween 2025 LB",
-        "Event": "Halloween",
-        "Year": "2025",
-        "Owner": "Walrus8495"
-      },
-      "Gold Snow Dagger": {
-        "Origin": "Christmas 2025 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "NiksPeak"
-      },
-      "Gold Snowcannon": {
-        "Origin": "Christmas 2025 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "Solzifyy"
-      },
-      "Silver Candy": {
-        "Origin": "Christmas 2017 LB",
-        "Event": "Christmas",
-        "Year": "2017",
-        "Owner": "DreamfulBella"
-      },
-      "Silver Hallow": {
-        "Origin": "Halloween 2018 LB",
-        "Event": "Halloween",
-        "Year": "2018",
-        "Owner": "Chowinz"
-      },
-      "Silver Sugar": {
-        "Origin": "Christmas 2018 LB",
-        "Event": "Christmas",
-        "Year": "2018",
-        "Owner": "mfdubs"
-      },
-      "Silver Elderwood (Hallows 19)": {
-        "Origin": "Halloween 2019 LB",
-        "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "Dheawalker"
-      },
-      "Silver Minty": {
-        "Origin": "Christmas 2019 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "DreamfulBella"
-      },
-      "Silver Logchopper": {
-        "Origin": "Christmas 2019 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "ChrisPatron"
-      },
-      "Silver Vamp's Edge": {
-        "Origin": "Halloween 2020 LB",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Owner": "ImFaire"
-      },
-      "Silver Iceblaster": {
-        "Origin": "Christmas 2020 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "LightenAli"
-      },
-      "Silver Icebreaker": {
-        "Origin": "Christmas 2020 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "ironjenjin"
-      },
-      "Silver Harvester": {
-        "Origin": "Halloween 2021 LB",
-        "Event": "Halloween",
-        "Year": "2021",
-        "Owner": "ChrisPatron"
-      },
-      "Silver Swirly (Xmas 21)": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "sirehns"
-      },
-      "Silver Elderwood (Hallows 22)": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Owner": "MorallyLow"
-      },
-      "Silver Icecrusher": {
-        "Origin": "Christmas 2022 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "sirehns"
-      },
-      "Silver Icepiercer": {
-        "Origin": "Christmas 2022 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "A_DawgFTW"
-      },
-      "Silver Traveler's": {
-        "Origin": "Halloween 2023 LB",
-        "Event": "Halloween",
-        "Year": "2023",
-        "Owner": "Slain_xz"
-      },
-      "Silver Gingerscythe": {
-        "Origin": "Christmas 2023 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "sirehns"
-      },
-      "Silver Gingerscope": {
-        "Origin": "Christmas 2023 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "Steadfast984O7"
-      },
-      "Silver Vampire's Axe": {
-        "Origin": "Halloween 2024 LB",
-        "Event": "Halloween",
-        "Year": "2024",
-        "Owner": "2huYui"
-      },
-      "Silver Constellation": {
-        "Origin": "Christmas 2024 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "fateoftheworldlol"
-      },
-      "Silver Celestial": {
-        "Origin": "Christmas 2024 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "Mrt_Tiago"
-      },
-      "Silver Synthwave": {
-        "Origin": "Summer 2025 LB",
-        "Event": "Summer",
-        "Year": "2025",
-        "Owner": "Walrus8495"
-      },
-      "Silver Raygun": {
-        "Origin": "Halloween 2025 LB",
-        "Event": "Halloween",
-        "Year": "2025",
-        "Owner": "Ninfiaa"
-      },
-      "Silver Snow Dagger": {
-        "Origin": "Christmas 2025 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "01_2027"
-      },
-      "Silver Snowcannon": {
-        "Origin": "Christmas 2025 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "Nathiyus"
-      },
-      "Bronze Candy": {
-        "Origin": "Christmas 2017 LB",
-        "Event": "Christmas",
-        "Year": "2017",
-        "Owner": "x808z"
-      },
-      "Bronze Hallow": {
-        "Origin": "Halloween 2018 LB",
-        "Event": "Halloween",
-        "Year": "2018",
-        "Owner": "Never_Again101"
-      },
-      "Bronze Sugar": {
-        "Origin": "Christmas 2018 LB",
-        "Event": "Christmas",
-        "Year": "2018",
-        "Owner": "OverseerGreenEye1"
-      },
-      "Bronze Elderwood (Hallows 19)": {
-        "Origin": "Halloween 2019 LB",
-        "Event": "Halloween",
-        "Year": "2019",
-        "Owner": "Chowinz"
-      },
-      "Bronze Minty": {
-        "Origin": "Christmas 2019 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "proto_fox"
-      },
-      "Bronze Logchopper": {
-        "Origin": "Christmas 2019 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2019",
-        "Owner": "dedpvp"
-      },
-      "Bronze Vamp's Edge": {
-        "Origin": "Halloween 2020 LB",
-        "Event": "Halloween",
-        "Year": "2020",
-        "Owner": "GalaxyPhoenixFlames"
-      },
-      "Bronze Iceblaster": {
-        "Origin": "Christmas 2020 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "aHappyBlaze"
-      },
-      "Bronze Icebreaker": {
-        "Origin": "Christmas 2020 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2020",
-        "Owner": "Avwwie"
-      },
-      "Bronze Harvester": {
-        "Origin": "Halloween 2021 LB",
-        "Event": "Halloween",
-        "Year": "2021",
-        "Owner": "dedpvp"
-      },
-      "Bronze Swirly (Xmas 21)": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021",
-        "Owner": "supscapes"
-      },
-      "Bronze Elderwood (Hallows 22)": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022",
-        "Owner": "Maliviolent"
-      },
-      "Bronze Icecrusher": {
-        "Origin": "Christmas 2022 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "Bmat213"
-      },
-      "Bronze Icepiercer": {
-        "Origin": "Christmas 2022 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2022",
-        "Owner": "StreamSpeed"
-      },
-      "Bronze Traveler's": {
-        "Origin": "Halloween 2023 LB",
-        "Event": "Halloween",
-        "Year": "2023",
-        "Owner": "semhsr"
-      },
-      "Bronze Gingerscythe": {
-        "Origin": "Christmas 2023 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "luckyyloll"
-      },
-      "Bronze Gingerscope": {
-        "Origin": "Christmas 2023 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2023",
-        "Owner": "Maliviolent"
-      },
-      "Bronze Vampire's Axe": {
-        "Origin": "Halloween 2024 LB",
-        "Event": "Halloween",
-        "Year": "2024",
-        "Owner": "StreamSpeed"
-      },
-      "Bronze Constellation": {
-        "Origin": "Christmas 2024 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "CoolBoyAwesome553"
-      },
-      "Bronze Celestial": {
-        "Origin": "Christmas 2024 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2024",
-        "Owner": "Walrus8495"
-      },
-      "Bronze Synthwave": {
-        "Origin": "Summer 2025 LB",
-        "Event": "Summer",
-        "Year": "2025",
-        "Owner": "Maliviolent"
-      },
-      "Bronze Raygun": {
-        "Origin": "Halloween 2025 LB",
-        "Event": "Halloween",
-        "Year": "2025",
-        "Owner": "doublehdude2"
-      },
-      "Bronze Snow Dagger": {
-        "Origin": "Christmas 2025 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "n9ughty"
-      },
-      "Bronze Snowcannon": {
-        "Origin": "Christmas 2025 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2025",
-        "Owner": "Rotanix"
-      },
-      "Blue Candy": {
-        "Origin": "Christmas 2017 LB",
-        "Event": "Christmas",
-        "Year": "2017"
-      },
-      "Red Hallow": {
-        "Origin": "Halloween 2018 LB",
-        "Event": "Halloween",
-        "Year": "2018"
-      },
-      "Blue Sugar": {
-        "Origin": "Christmas 2018 LB",
-        "Event": "Christmas",
-        "Year": "2018"
-      },
-      "Blue Elderwood (Hallows 19)": {
-        "Origin": "Halloween 2019 LB",
-        "Event": "Halloween",
-        "Year": "2019"
-      },
-      "Blue Minty": {
-        "Origin": "Christmas 2019 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2019"
-      },
-      "Blue Logchopper": {
-        "Origin": "Christmas 2019 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2019"
-      },
-      "Blue Vamp's Edge": {
-        "Origin": "Halloween 2020 LB",
-        "Event": "Halloween",
-        "Year": "2020"
-      },
-      "Red Iceblaster": {
-        "Origin": "Christmas 2020 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2020"
-      },
-      "Red Icebreaker": {
-        "Origin": "Christmas 2020 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2020"
-      },
-      "Blue Harvester": {
-        "Origin": "Halloween 2021 LB",
-        "Event": "Halloween",
-        "Year": "2021"
-      },
-      "Blue Swirly (Xmas 21)": {
-        "Origin": "Christmas 2021 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2021"
-      },
-      "Blue Elderwood (Hallows 22)": {
-        "Origin": "Halloween 2022 LB",
-        "Event": "Halloween",
-        "Year": "2022"
-      },
-      "Red Icecrusher": {
-        "Origin": "Christmas 2022 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2022"
-      },
-      "Red Icepiercer": {
-        "Origin": "Christmas 2022 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2022"
-      },
-      "Red Traveler's": {
-        "Origin": "Halloween 2023 LB",
-        "Event": "Halloween",
-        "Year": "2023"
-      },
-      "Blue Gingerscythe": {
-        "Origin": "Christmas 2023 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2023"
-      },
-      "Blue Gingerscope": {
-        "Origin": "Christmas 2023 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2023"
-      },
-      "Purple Vampire's Axe": {
-        "Origin": "Halloween 2024 LB",
-        "Event": "Halloween",
-        "Year": "2024"
-      },
-      "Red Constellation": {
-        "Origin": "Christmas 2024 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2024"
-      },
-      "Red Celestial": {
-        "Origin": "Christmas 2024 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2024"
-      },
-      "Blue Synthwave": {
-        "Origin": "Summer 2025 LB",
-        "Event": "Summer",
-        "Year": "2025"
-      },
-      "Red Raygun": {
-        "Origin": "Halloween 2025 LB",
-        "Event": "Halloween",
-        "Year": "2025"
-      },
-      "Red Snow Dagger": {
-        "Origin": "Christmas 2025 Gifting LB",
-        "Event": "Christmas",
-        "Year": "2025"
-      },
-      "Red Snowcannon": {
-        "Origin": "Christmas 2025 Tokens LB",
-        "Event": "Christmas",
-        "Year": "2025"
       }
     },
     "Ancients": {
@@ -9213,7 +9236,7 @@
         "Year": "2018",
         "PctChange": "0%"
       },
-      "Stickers Gun": {
+      "Stickers Gun (Summer 23)": {
         "Value": "x3 T1 Commons",
         "Stability": "Stable",
         "Demand": "1",
@@ -9733,7 +9756,7 @@
         "Year": "2023",
         "PctChange": "0%"
       },
-      "Leaves": {
+      "Leaves (Summer 25)": {
         "Value": "x2 T1 Commons",
         "Stability": "Stable",
         "Demand": "1",
@@ -9923,6 +9946,16 @@
         "Year": "2024",
         "PctChange": "0%"
       },
+      "Stickers Gun (Summer 25)": {
+        "Value": "x2 T1 Commons",
+        "Stability": "Stable",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Summer 2025 (Unboxed)",
+        "Event": "Summer",
+        "Year": "2025",
+        "PctChange": "0%"
+      },
       "Stickers Gun (Xmas 22)": {
         "Value": "x2 T1 Commons",
         "Stability": "Stable",
@@ -9963,7 +9996,7 @@
         "Year": "2024",
         "PctChange": "0%"
       },
-      "Stickers Knife": {
+      "Stickers Knife (Summer 23)": {
         "Value": "x2 T1 Commons",
         "Stability": "Stable",
         "Demand": "1",
@@ -9971,6 +10004,16 @@
         "Origin": "Summer 2023 (Tier 1)",
         "Event": "Summer",
         "Year": "2023",
+        "PctChange": "0%"
+      },
+      "Stickers Knife (Summer 25)": {
+        "Value": "x2 T1 Commons",
+        "Stability": "Stable",
+        "Demand": "1",
+        "Rarity": "1",
+        "Origin": "Summer 2025 (Tier 4)",
+        "Event": "Summer",
+        "Year": "2025",
         "PctChange": "0%"
       },
       "Stickers Knife (Xmas 24)": {
@@ -10013,7 +10056,7 @@
         "Year": "2025",
         "PctChange": "0%"
       },
-      "Stickers": {
+      "Stickers (Thanksgiving 25)": {
         "Value": "x2 T1 Commons",
         "Stability": "Stable",
         "Demand": "1",
